@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fixsheet | Website audits with practical fixes</title>
+    <meta
+      name="description"
+      content="See where your site loses readers and search visibility. Get evidence, suggested code and a prioritized repair plan for up to 25 public pages."
+    />
+    <meta
+      property="og:title"
+      content="Fixsheet | Website audits with the fixes written out"
+    />
+    <meta property="og:site_name" content="Fixsheet" />
+    <meta
+      property="og:description"
+      content="Explore a sample audit of a fictional field guide, from page evidence to corrected markup."
+    />
+    <link rel="canonical" href="https://emeads15-pixel.github.io/fixsheet/" />
+    <meta property="og:image" content="https://emeads15-pixel.github.io/fixsheet/share.png" />
+    <meta property="og:url" content="https://emeads15-pixel.github.io/fixsheet/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Fixsheet"
+      }
+    </script>
+    <script defer src="./config.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap">
+      <a class="word" href="./"
+        ><img src="./mark.svg" alt="" width="35" height="35" />Fixsheet</a
+      >
+      <nav aria-label="Main">
+        <a href="#report">Sample report</a><a href="#pricing">Pricing</a
+        ><a href="#faq">FAQ</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="wrap hero">
+        <div>
+          <h1>Website audits with the fixes written out.</h1>
+          <p>
+            Find accessibility and search issues. Hand your developer the
+            evidence, suggested code and a prioritized plan for the week.
+          </p>
+          <a href="#report" id="preview" class="btn">See a sample report</a>
+          <small id="demo"
+            >Sample audit of a fictional field guide. Your site is scanned after
+            checkout.</small
+          >
+        </div>
+        <aside aria-label="Example fix" class="proof">
+          <div class="slip">
+            <div class="line">
+              <span>fieldguide.example</span><span>Sample fix</span>
+            </div>
+            <h2 id="proof-title">Inside the report</h2>
+            <p id="proof-why">Open the sample to review the findings.</p>
+            <div class="mono">Evidence</div>
+            <pre id="proof-data">Saved audit</pre>
+            <div class="mono">Suggested markup</div>
+            <pre class="change" id="proof-code">See the full report below.</pre>
+            <a href="#report"
+              >Explore the findings <span aria-hidden="true">↓</span></a
+            >
+          </div>
+        </aside>
+      </div>
+      <section id="report" class="band">
+        <div class="wrap">
+          <div class="row">
+            <div>
+              <p class="mono">Sample report / fieldguide.example</p>
+              <h2 tabindex="-1" id="results">What the audit found</h2>
+            </div>
+            <div class="downloads">
+              <a href="./fieldguide-full.html">Read HTML</a
+              ><a class="btn" href="./fieldguide-full.pdf">Open PDF</a>
+            </div>
+          </div>
+          <p id="status" role="status">Saved preview. No live scan.</p>
+          <div class="sheets">
+            <a href="./fieldguide-full.pdf#page=1"
+              ><img width="306" height="396" src="./cover.png" alt="" />01 /
+              Cover</a
+            >
+            <a href="./fieldguide-full.pdf#page=2"
+              ><img width="306" height="396" src="./priorities.png" alt="" />02
+              / Priorities</a
+            >
+            <a href="./fieldguide-full.pdf#page=4"
+              ><img width="306" height="396" src="./fix.png" alt="" />04 /
+              Fixes</a
+            >
+          </div>
+          <div id="scores"></div>
+          <div class="controls" hidden>
+            <label
+              >Category
+              <select id="category" aria-label="Category">
+                <option value="">All categories</option>
+              </select></label
+            >
+            <label
+              >Severity
+              <select id="severity" aria-label="Severity">
+                <option value="">All severities</option>
+              </select></label
+            >
+            <span id="count" aria-live="polite"></span>
+          </div>
+          <div
+            id="issues"
+            tabindex="0"
+            role="region"
+            aria-label="Filtered findings"
+          ></div>
+          <noscript
+            >Read the linked report for all findings. JavaScript enables
+            filtering.</noscript
+          >
+        </div>
+      </section>
+      <section id="pricing" class="wrap">
+        <h2>Choose your coverage</h2>
+        <p>
+          One-time reports, delivered within 24 hours of receiving your URLs and
+          any agency branding.
+        </p>
+        <div class="tiers">
+          <article>
+            <h3>Express</h3>
+            <strong>$19</strong>
+            <p>
+              One homepage. See what to fix first and get the code to start.
+            </p>
+            <ul>
+              <li>PDF, HTML and JSON delivered to you</li>
+              <li>
+                Mobile contrast and tap-target checks where rendering succeeds
+              </li>
+              <li>Written fixes and a prioritized plan</li>
+            </ul>
+            <div data-tier="express">Checkout opens soon</div>
+          </article>
+          <article>
+            <h3>Full Report</h3>
+            <strong>$79</strong>
+            <p>
+              Up to 25 pages on one site. Spot problems that repeat across
+              pages.
+            </p>
+            <ul>
+              <li>Everything in Express</li>
+              <li>Page scores and affected paths</li>
+              <li>Grouped template issues so one fix can help many pages</li>
+            </ul>
+            <div data-tier="full">Checkout opens soon</div>
+          </article>
+          <article>
+            <h3>Agency 5-Pack</h3>
+            <strong>$249</strong>
+            <p>
+              Submit five sites in one order. Give each client a Full Report
+              under your name.
+            </p>
+            <ul>
+              <li>Up to 25 pages per site</li>
+              <li>Your logo, name and color</li>
+              <li>No Fixsheet branding</li>
+            </ul>
+            <div data-tier="agency">Checkout opens soon</div>
+          </article>
+        </div>
+      </section>
+      <section class="band" id="developers">
+        <div class="wrap split">
+          <div>
+            <p class="mono">For developers / Free CLI</p>
+            <h2>Check a homepage locally</h2>
+            <pre>npx fixsheet https://your-site</pre>
+            <small
+              >Package launching soon. Requires Node.js and Chrome for rendered
+              checks.</small
+            >
+          </div>
+          <div>
+            <h3>Which check fits the job?</h3>
+            <dl>
+              <dt>Free browser checkers</dt>
+              <dd>Inspect the page you have open while you work.</dd>
+              <dt>Free Fixsheet CLI</dt>
+              <dd>
+                Run the same homepage checks on your machine. See priorities in
+                the terminal or export a report.
+              </dd>
+              <dt>Delivered reports</dt>
+              <dd>
+                With Express, we run the scan and deliver a PDF with written
+                fixes and a prioritized plan. Full groups issues across pages.
+                Agency adds your branding.
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+      <section class="wrap split" id="faq">
+        <div>
+          <h2>How it works</h2>
+          <p>
+            We fetch public pages only and respect crawler rules. The sample is
+            a saved report. Opening it starts no live scan.
+          </p>
+        </div>
+        <div>
+          <details open>
+            <summary>How is the score calculated?</summary>
+            <p>
+              We group repeats by rule and severity, then weight each group by
+              the share of checked pages it affects. Repetition can raise the
+              penalty by up to half. Critical, high, medium and low weights are
+              25, 10, 5 and 1.5. Informational items carry no penalty. The score
+              falls on a curve from 100. Any critical issue caps that category
+              at 59.
+            </p>
+            <p>
+              Accessibility contributes 35%, technical SEO 40% and AI readiness
+              25%. Security headers and image performance are reported
+              separately.
+            </p>
+          </details>
+          <details>
+            <summary>What does a scan cover?</summary>
+            <p>
+              We check markup, search metadata, structured data, crawler access
+              and a sample of images and links. When Chrome is available we also
+              test mobile target size, contrast and content that depends on
+              JavaScript. Reports flag missing coverage.
+            </p>
+          </details>
+          <details>
+            <summary>Why might a report cover fewer than 25 pages?</summary>
+            <p>
+              We follow reachable internal links within a time limit. Crawl
+              restrictions, navigation, network errors and site size can reduce
+              coverage. The five-page sample is a fictional site we built and
+              scanned locally to demonstrate shared issues.
+            </p>
+          </details>
+          <details>
+            <summary>Will this prove my website is accessible?</summary>
+            <p>
+              Automated checks. Not a legal certification or a guarantee of
+              rankings or AI citations. Test changes with users, assistive
+              technology and your own editorial judgment.
+            </p>
+          </details>
+          <details>
+            <summary>Can I scan a private staging site?</summary>
+            <p>
+              No. Use public URLs without logins, private data or access keys.
+              We do not submit forms or sign in.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <small
+        >Fixsheet is operated by ECM Holdings Group LLC, St. Petersburg,
+        Florida.</small
+      >
+      <nav aria-label="Policies">
+        <a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a
+        ><a href="./refunds.html">Refunds</a>
+      </nav>
+    </footer>
+  </body>
+</html>

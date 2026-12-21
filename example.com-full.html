@@ -1,0 +1,676 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>example.com · Fixsheet</title>
+<style>:root{--accent:#00634f} @page{
+@top-left{content:"\46 \69 \78 \73 \68 \65 \65 \74 \20 \20 \20 \2f \20 \20 \20 \65 \78 \61 \6d \70 \6c \65 \2e \63 \6f \6d "} @top-right{content:"Full Report     /     Dec 20, 2026, 10:32 PM ET"}
+@bottom-left{content:"\46 \69 \78 \73 \68 \65 \65 \74 \20 \20 \20 \20 \2f \20 \20 \20 \20 \57 \65 \62 \73 \69 \74 \65 \20 \61 \75 \64 \69 \74 "}
+@bottom-right{content:counter(page) "   /   " counter(pages)}}
+@page {
+  size: Letter;
+  margin: 0.75in 0.72in 0.73in;
+  @top-left {
+    font:
+      9pt Menlo,
+      monospace;
+    color: #36514c;
+  }
+  @top-right {
+    font:
+      9pt Menlo,
+      monospace;
+    color: #36514c;
+  }
+  @bottom-left {
+    font:
+      9pt Menlo,
+      monospace;
+    color: #36514c;
+  }
+  @bottom-right {
+    font:
+      9pt Menlo,
+      monospace;
+    color: #36514c;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font:
+    11pt/1.4 'Helvetica Neue',
+    Arial,
+    sans-serif;
+  color: #152925;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+section {
+  border-top: 3pt solid var(--accent);
+  break-before: page;
+}
+section:first-child {
+  break-before: auto;
+  border-top: 9pt solid var(--accent);
+}
+.identity {
+  font-size: 21pt;
+  font-weight: bold;
+  letter-spacing: -0.7pt;
+  margin: 15pt 0 48pt;
+}
+.identity img {
+  max-width: 135pt;
+  max-height: 38pt;
+  vertical-align: middle;
+  margin-right: 15pt;
+}
+.meta,
+small,
+.address,
+.scope,
+pre,
+td:first-child {
+  font:
+    9pt/1.4 Menlo,
+    monospace;
+}
+.meta,
+small {
+  color: #34554e;
+}
+h1,
+h2,
+h3,
+.meta {
+  break-after: avoid;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 40pt;
+  line-height: 1.08;
+  letter-spacing: -1.7pt;
+  margin: 10pt 0;
+}
+.hero {
+  font-size: 15pt;
+  margin: 20pt 0;
+  border-top: 1px solid #a2b6b0;
+}
+.hero strong {
+  font-size: 90pt;
+  line-height: 1.2;
+  letter-spacing: -5pt;
+  margin-right: 12pt;
+}
+.metric {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  border-bottom: 1px solid #cbdad5;
+  padding: 12pt 0;
+  font-weight: bold;
+}
+.metric > * {
+  display: table-cell;
+  vertical-align: middle;
+}
+.metric span {
+  width: 30%;
+}
+.metric div {
+  width: 60%;
+}
+.metric svg {
+  display: block;
+  width: 100%;
+}
+.metric b {
+  width: 10%;
+  text-align: right;
+}
+.scope {
+  margin: 22pt 0 10pt;
+}
+.notice {
+  background: #eaf3ed;
+  padding: 10pt;
+  border-left: 3pt solid var(--accent);
+  font-size: 10pt;
+}
+.fine {
+  font-size: 9.5pt;
+  color: #445954;
+  margin-top: 12pt;
+}
+h2 {
+  font-size: 26pt;
+  letter-spacing: -1pt;
+  line-height: 1.15;
+  margin: 17pt 0 18pt;
+}
+small {
+  letter-spacing: 0;
+  display: inline-block;
+  margin-right: 16pt;
+}
+h3 {
+  font-size: 13pt;
+  line-height: 1.2;
+  margin: 14pt 0 6pt;
+}
+p {
+  margin: 5pt 0 8pt;
+  orphans: 2;
+  widows: 2;
+}
+article,
+.day,
+tr {
+  break-inside: avoid;
+}
+.priority,
+.day {
+  border-top: 1px solid #bdcdc9;
+  padding: 7pt 0;
+}
+.priority h3,
+.day h3 {
+  margin: 1pt 0 4pt;
+}
+.priority p,
+.day p {
+  font-size: 10.5pt;
+  margin: 0;
+}
+.lead {
+  font-size: 12pt;
+  margin-bottom: 16pt;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10pt;
+  table-layout: fixed;
+  font-size: 9pt;
+}
+th,
+td {
+  border-bottom: 1px solid #c1cfca;
+  text-align: right;
+  padding: 4pt 2pt;
+}
+td:first-child,
+th:first-child {
+  width: 31%;
+  text-align: left;
+}
+th {
+  background: #ebf2f0;
+}
+.finding {
+  border-top: 1px solid #93aba4;
+  padding: 9pt 0 6pt;
+}
+.finding h3 {
+  font-size: 14pt;
+  margin: 5pt 0;
+}
+.finding p {
+  font-size: 10.5pt;
+  margin: 4pt 0;
+}
+.long {
+  break-inside: auto;
+}
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  background: #f0f2f2;
+  padding: 7pt 9pt;
+  margin: 6pt 0;
+  orphans: 2;
+  widows: 2;
+}
+.fix {
+  background: #e5f3eb;
+  border-left: 2pt solid var(--accent);
+}
+ul {
+  padding-left: 16pt;
+  font-size: 10pt;
+}
+@media screen {
+  body {
+    background: #e3e9e7;
+  }
+  main {
+    max-width: 8.5in;
+    margin: auto;
+  }
+  section {
+    background: white;
+    padding: 5%;
+    margin: 1em 0;
+  }
+  h1 {
+    font-size: clamp(23pt, 6vw, 40pt);
+  }
+  table {
+    font-size: clamp(7pt, 1.9vw, 10pt);
+  }
+}
+.stats {
+  font:
+    8.5pt/1.4 Menlo,
+    monospace;
+  color: #36514c;
+  margin: 3pt 0;
+}
+.priority {
+  padding: 5pt 0;
+}
+.priority p,
+.day p,
+.method p,
+.coverage p {
+  font-size: 10pt;
+}
+.priority h3,
+.day h3 {
+  font-size: 12pt;
+}
+.paths td:first-child,
+.paths th:first-child {
+  width: 8%;
+}
+.paths td:nth-child(2),
+.paths th:nth-child(2) {
+  width: 53%;
+  text-align: left;
+}
+.paths td:nth-child(2) {
+  font:
+    8pt Menlo,
+    monospace;
+  word-break: break-all;
+}
+.paths td,
+.paths th {
+  padding: 3pt 2pt;
+}
+.entry {
+  break-inside: avoid;
+  border-bottom: 1px solid #bdcdc9;
+  padding: 6pt 0;
+}
+.entry h3 {
+  margin: 2pt 0;
+  font-size: 11pt;
+}
+.entry .address {
+  font-size: 8pt;
+}
+.details td:first-child,
+.details th:first-child {
+  width: 55%;
+}
+.method td:first-child,
+.method th:first-child {
+  width: 20%;
+}
+.method td,
+.method th {
+  text-align: center;
+}
+.finding pre {
+  font-size: 8.5pt;
+}
+@media print {
+  .express .details,
+  .express .method,
+  .express .roadmap {
+    break-before: auto;
+    border-top: none;
+  }
+  .express .finding {
+    padding: 5pt 0;
+  }
+  .express .finding h3 {
+    font-size: 11pt;
+    margin: 2pt 0;
+  }
+  .express .finding p,
+  .express .method p,
+  .express .day p,
+  .express .roadmap p {
+    font-size: 9pt;
+    margin: 2pt 0;
+  }
+  .express .finding pre {
+    font-size: 8pt;
+    margin: 3pt 0;
+    padding: 4pt 6pt;
+  }
+  .express .stats,
+  .express .meta {
+    font-size: 8pt;
+    margin: 1pt 0;
+  }
+  .express .day {
+    padding: 3pt 0;
+  }
+  .express h2 {
+    font-size: 21pt;
+    margin: 12pt 0;
+  }
+  .express h3 {
+    margin: 7pt 0 3pt;
+  }
+  .express td,
+  .express th {
+    padding: 2pt;
+  }
+}
+.info {
+  break-inside: avoid;
+}
+.sampleline {
+  font:
+    8pt/1.3 Menlo,
+    monospace;
+  color: var(--accent);
+  margin-top: 3pt;
+}
+@media print {
+  .full .priority {
+    padding: 4pt 0;
+  }
+  .full .priority p {
+    font-size: 9pt;
+  }
+  .full .details td {
+    padding: 3pt 2pt;
+  }
+  .full .entry h3 {
+    line-height: 1.45;
+  }
+}
+.sampleline {
+  display: block;
+}
+.priority,
+.access {
+  break-inside: avoid;
+}
+@media print {
+  .full .roadmap {
+    break-before: auto;
+    break-inside: avoid;
+    border: none;
+  }
+  .full .day {
+    padding: 5pt 0;
+  }
+  .single .finding {
+    padding: 8pt 0 4pt;
+  }
+  .full .priority h3 {
+    font-size: 11.5pt;
+  }
+  .appendix .entry {
+    padding: 4pt 0;
+  }
+}
+@media print {
+  .compact .entry {
+    padding: 2pt 0;
+  }
+  .compact .entry h3 {
+    font-size: 10pt;
+    line-height: 1.2;
+  }
+  .compact .entry .address {
+    line-height: 1.25;
+  }
+}
+.headers,
+.example {
+  break-inside: avoid;
+}
+.headers article {
+  font-size: 9pt;
+  padding: 4pt 0;
+}
+@media print {
+  .full .priority {
+    padding: 3pt 0;
+  }
+  .full .priority h3,
+  .full .priority .stats {
+    margin: 1pt 0;
+  }
+  .priority .sampleline {
+    margin-top: 1pt;
+  }
+  .finding .example + .example {
+    margin-top: 9pt;
+  }
+}
+</style></head><body class="full single">
+<main><section class="cover"><div class="identity">Fixsheet</div>
+<div class="meta">Full Report &nbsp; / &nbsp; Dec 20, 2026, 10:32 PM ET</div>
+<h1>example.com</h1><div class="address">https://example.com/</div>
+<div class="hero"><strong>80</strong> / 100 &nbsp; Overall score</div>
+<div class="metric"><span>Accessibility</span><div><svg aria-hidden="true" viewBox="0 0 400 9" width="100%" height="9" preserveAspectRatio="none"><rect width="400" height="9" fill="#dce6e3"/><rect width="332" height="9" fill="#00634f"/></svg></div><b>83</b></div><div class="metric"><span>Technical SEO</span><div><svg aria-hidden="true" viewBox="0 0 400 9" width="100%" height="9" preserveAspectRatio="none"><rect width="400" height="9" fill="#dce6e3"/><rect width="300" height="9" fill="#00634f"/></svg></div><b>75</b></div><div class="metric"><span>AI readiness</span><div><svg aria-hidden="true" viewBox="0 0 400 9" width="100%" height="9" preserveAspectRatio="none"><rect width="400" height="9" fill="#dce6e3"/><rect width="332" height="9" fill="#00634f"/></svg></div><b>83</b></div>
+<p class="scope">1 page crawled &nbsp; / &nbsp; 24 groups &nbsp; / &nbsp; 24 observations</p>
+<p class="notice">Rendered checks ran on 1 of 1 page, including the homepage.</p>
+<p class="fine">Automated checks. Not a legal certification or a guarantee of rankings or AI citations.</p></section>
+<section><h2><small>01</small>Executive summary</h2>
+<p class="lead">20 issues by score impact · 0 critical or high · 4 informational groups</p>
+<div class="priority"><h3><small>#01</small>Add a main heading</h3><div class="stats">1 instance · 1 of 1 page · example at /</div><p>Place the page topic above the first paragraph.<span class="sampleline">&lt;h1&gt;example.com&lt;/h1&gt;</span></p></div><div class="priority"><h3><small>#02</small>Identify the main content</h3><div class="stats">1 instance · 1 of 1 page · example at /</div><p>Wrap the primary content once, outside repeated navigation.<span class="sampleline">&lt;main id=&quot;main&quot;&gt;
+  &lt;!-- Move primary content here --&gt;
+&lt;/main&gt;</span></p></div><div class="priority"><h3><small>#03</small>Identify the site in structured data</h3><div class="stats">1 instance · 1 of 1 page · example at /</div><p>Verify the name and insert a WebSite record in the head.<span class="sampleline">&quot;@type&quot;:&quot;WebSite&quot;,&quot;name&quot;:&quot;example.com&quot;</span></p></div><div class="priority"><h3><small>#04</small>Expose the primary text without JavaScript</h3><div class="stats">1 instance · 1 of 1 page · example at /</div><p>Send core content and links in the initial HTML.</p></div><div class="priority"><h3><small>#05</small>Add a meta description</h3><div class="stats">1 instance · 1 of 1 page · example at /</div><p>Aim for 70–160 characters. Include the page topic and relevant context.</p></div>
+<h3>Scorecard by issue group</h3>
+<table><thead><tr><th>Category</th><th>Score</th><th>critical</th><th>high</th><th>medium</th><th>low</th><th>info</th></tr></thead><tbody><tr><td>Accessibility</td><td>83</td><td>0</td><td>0</td><td>2</td><td>1</td><td>0</td></tr><tr><td>Technical SEO</td><td>75</td><td>0</td><td>0</td><td>1</td><td>8</td><td>1</td></tr><tr><td>AI readiness</td><td>83</td><td>0</td><td>0</td><td>2</td><td>1</td><td>2</td></tr><tr><td>Performance</td><td>100</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Security</td><td>88</td><td>0</td><td>0</td><td>0</td><td>5</td><td>1</td></tr><tr><td>Total</td><td>80</td><td>0</td><td>0</td><td>5</td><td>15</td><td>4</td></tr></tbody></table>
+<p class="fine">Overall weights · Accessibility 35% &nbsp; / &nbsp; Technical SEO 40% &nbsp; / &nbsp; AI readiness 25%. Performance and security appear separately.</p>
+</section>
+<section class="coverage"><h2><small>02</small>Coverage</h2>
+<p>Rendered checks ran on 1 of 1 page, including the homepage. </p>
+<h3>Page scores and instance counts</h3>
+<p class="address">https://example.com · 1 pages</p>
+<div class="paths"><table><thead><tr><th>Score</th><th>Path</th><th>Crit</th><th>High</th><th>Med</th><th>Low</th><th>Info</th></tr></thead><tbody><tr><td>80</td><td>/</td><td>0</td><td>0</td><td>5</td><td>15</td><td>4</td></tr></tbody></table></div>
+<div class="access"><h3>Search and AI access</h3>
+<p>robots.txt · HTTP 404 &nbsp; / &nbsp; 0 sitemap declarations &nbsp; / &nbsp; llms.txt · HTTP 404</p>
+<p class="address">https://example.com/sitemap.xml · HTTP 404</p>
+<table><thead><tr><th>Crawler</th><th>Robots policy</th></tr></thead><tbody><tr><td>GPTBot</td><td>allowed</td></tr><tr><td>OAI-SearchBot</td><td>allowed</td></tr><tr><td>ChatGPT-User</td><td>allowed</td></tr><tr><td>ClaudeBot</td><td>allowed</td></tr><tr><td>Claude-SearchBot</td><td>allowed</td></tr><tr><td>PerplexityBot</td><td>allowed</td></tr><tr><td>Google-Extended</td><td>allowed</td></tr><tr><td>CCBot</td><td>allowed</td></tr><tr><td>Applebot-Extended</td><td>allowed</td></tr></tbody></table>
+<p class="fine">Policy reflects matching groups, including wildcard defaults. A missing file implies default access. Permission does not demonstrate visits or use.</p>
+<h3>Homepage content</h3>
+<p>0 schema types · none detected<br>0 question headings · 0 definition lists · 156 summary characters</p><p>Raw / rendered · 132 / 779 non-space characters · 0 / 1 links</p>
+</div>
+<h3>Appendix A · Affected paths</h3><p>All 24 groups apply to /. See the JSON for complete evidence and code.</p>
+</section>
+<section class="details"><h2><small>03</small>Findings and fixes</h2>
+<article class="finding">
+<div class="meta">#01 &nbsp; / &nbsp; medium &nbsp; / &nbsp; Accessibility &nbsp; / &nbsp; WCAG 1.3.1</div>
+<h3>Add a main heading</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>A visible heading helps visitors confirm the topic.</p>
+<div class="example"><pre>/  h1 · 0 matches</pre>
+<p><b>Fix</b> &nbsp; Place the page topic above the first paragraph.</p>
+<pre class="fix">&lt;h1&gt;example.com&lt;/h1&gt;</pre></div>
+</article><article class="finding">
+<div class="meta">#02 &nbsp; / &nbsp; medium &nbsp; / &nbsp; Accessibility &nbsp; / &nbsp; WCAG 1.3.1</div>
+<h3>Identify the main content</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Landmark navigation can take readers straight to the page content.</p>
+<div class="example"><pre>/  main or role=main · 0 matches</pre>
+<p><b>Fix</b> &nbsp; Wrap the primary content once, outside repeated navigation.</p>
+<pre class="fix">&lt;main id=&quot;main&quot;&gt;
+  &lt;!-- Move primary content here --&gt;
+&lt;/main&gt;</pre></div>
+</article><article class="finding">
+<div class="meta">#03 &nbsp; / &nbsp; medium &nbsp; / &nbsp; AI readiness</div>
+<h3>Identify the site in structured data</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>A named entity helps machines connect pages to a publisher.</p>
+<div class="example"><pre>/  Entity types · none</pre>
+<p><b>Fix</b> &nbsp; Verify the name and insert a WebSite record in the head.</p>
+<pre class="fix">&lt;script type=&quot;application/ld+json&quot;&gt;{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;WebSite&quot;,&quot;name&quot;:&quot;example.com&quot;,&quot;url&quot;:&quot;https://example.com/&quot;}&lt;/script&gt;</pre></div>
+</article><article class="finding">
+<div class="meta">#04 &nbsp; / &nbsp; medium &nbsp; / &nbsp; AI readiness</div>
+<h3>Expose the primary text without JavaScript</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Crawlers without scripting may miss more than half the text.</p>
+<div class="example"><pre>/  Raw · 132 characters, 0 links · Rendered · 779 characters, 1 links · Rendered excerpt · Learn more</pre>
+<p><b>Fix</b> &nbsp; Send core content and links in the initial HTML.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#05 &nbsp; / &nbsp; medium &nbsp; / &nbsp; Technical SEO</div>
+<h3>Add a meta description</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Result previews may omit context or truncate important words.</p>
+<div class="example"><pre>/  description · 0 characters · </pre>
+<p><b>Fix</b> &nbsp; Aim for 70–160 characters. Include the page topic and relevant context.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#06 &nbsp; / &nbsp; low &nbsp; / &nbsp; Accessibility &nbsp; / &nbsp; WCAG 2.4.1</div>
+<h3>Provide a route past repeated content</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Keyboard users benefit when long navigation repeats.</p>
+<div class="example"><pre>/  &lt;a href=&quot;https://iana.org/help/example-domains&quot;&gt;Learn more&lt;/a&gt;</pre>
+<p><b>Fix</b> &nbsp; If navigation repeats, add a first link and matching main target.</p>
+<pre class="fix">&lt;a href=&quot;#main&quot;&gt;Skip to content&lt;/a&gt;</pre></div>
+</article><article class="finding">
+<div class="meta">#07 &nbsp; / &nbsp; low &nbsp; / &nbsp; AI readiness</div>
+<h3>Review identity links</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Verified external profiles may clarify who publishes the site.</p>
+<div class="example"><pre>/  Entity sameAs URLs · 0</pre>
+<p><b>Fix</b> &nbsp; Include sameAs only for profiles you control.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#08 &nbsp; / &nbsp; low &nbsp; / &nbsp; Security</div>
+<h3>Review CSP</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>A missing response header is a hardening opportunity, not proof of exposure.</p>
+<div class="example"><pre>/  content-security-policy absent on HTTP 200</pre>
+<p><b>Fix</b> &nbsp; A policy can limit script sources. Start with a report-only policy.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#09 &nbsp; / &nbsp; low &nbsp; / &nbsp; Security</div>
+<h3>Review the HTTP entry point</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Unencrypted entry points may expose content.</p>
+<div class="example"><pre>/  http://example.com/ · HTTP 200</pre>
+<p><b>Fix</b> &nbsp; Once TLS works, redirect HTTP requests to HTTPS.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#10 &nbsp; / &nbsp; low &nbsp; / &nbsp; Security</div>
+<h3>Review HSTS</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>A missing response header is a hardening opportunity, not proof of exposure.</p>
+<div class="example"><pre>/  strict-transport-security absent on HTTP 200</pre>
+<p><b>Fix</b> &nbsp; Consider HSTS after validating HTTPS coverage.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#11 &nbsp; / &nbsp; low &nbsp; / &nbsp; Security</div>
+<h3>Review X-Content-Type-Options</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>A missing response header is a hardening opportunity, not proof of exposure.</p>
+<div class="example"><pre>/  x-content-type-options absent on HTTP 200</pre>
+<p><b>Fix</b> &nbsp; Consider nosniff with correct MIME types.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#12 &nbsp; / &nbsp; low &nbsp; / &nbsp; Security</div>
+<h3>Review Framing policy</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>A missing response header is a hardening opportunity, not proof of exposure.</p>
+<div class="example"><pre>/  x-frame-options absent on HTTP 200</pre>
+<p><b>Fix</b> &nbsp; Consider CSP frame-ancestors unless embedding is intended.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#13 &nbsp; / &nbsp; low &nbsp; / &nbsp; Technical SEO</div>
+<h3>Declare the preferred URL</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>A single preference helps consolidate duplicate URLs.</p>
+<div class="example"><pre>/  link[rel=canonical] · 0</pre>
+<p><b>Fix</b> &nbsp; Use this address if it is the preferred version.</p>
+<pre class="fix">&lt;link rel=&quot;canonical&quot; href=&quot;https://example.com/&quot;&gt;</pre></div>
+</article><article class="finding">
+<div class="meta">#14 &nbsp; / &nbsp; low &nbsp; / &nbsp; Technical SEO</div>
+<h3>Add og:description</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Shared links may lack a useful preview.</p>
+<div class="example"><pre>/  og:description · no content</pre>
+<p><b>Fix</b> &nbsp; Set the value for this page and verify it in a preview.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#15 &nbsp; / &nbsp; low &nbsp; / &nbsp; Technical SEO</div>
+<h3>Add og:image</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Shared links may lack a useful preview.</p>
+<div class="example"><pre>/  og:image · no content</pre>
+<p><b>Fix</b> &nbsp; Choose a public raster image at least 200 × 200 pixels. Verify the preview.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#16 &nbsp; / &nbsp; low &nbsp; / &nbsp; Technical SEO</div>
+<h3>Add og:title</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Shared links may lack a useful preview.</p>
+<div class="example"><pre>/  og:title · no content</pre>
+<p><b>Fix</b> &nbsp; Set the value for this page and verify it in a preview.</p>
+<pre class="fix">&lt;meta property=&quot;og:title&quot; content=&quot;Example Domain&quot;&gt;</pre></div>
+</article><article class="finding">
+<div class="meta">#17 &nbsp; / &nbsp; low &nbsp; / &nbsp; Technical SEO</div>
+<h3>Review crawler guidance</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Without a robots file crawlers may assume default access.</p>
+<div class="example"><pre>/  https://example.com/robots.txt · HTTP 404</pre>
+<p><b>Fix</b> &nbsp; Publish intentional crawl rules and a sitemap location.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#18 &nbsp; / &nbsp; low &nbsp; / &nbsp; Technical SEO</div>
+<h3>Check sitemap availability</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>A sitemap can expose pages outside navigation.</p>
+<div class="example"><pre>/  https://example.com/sitemap.xml · HTTP 404</pre>
+<p><b>Fix</b> &nbsp; Serve valid XML here or declare an alternate location.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#19 &nbsp; / &nbsp; low &nbsp; / &nbsp; Technical SEO</div>
+<h3>Title length outside suggested range</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Result previews may omit context or truncate important words.</p>
+<div class="example"><pre>/  title · 14 characters · Example Domain</pre>
+<p><b>Fix</b> &nbsp; Aim for 30–60 characters. Include the page topic and relevant context.</p>
+</div>
+</article><article class="finding">
+<div class="meta">#20 &nbsp; / &nbsp; low &nbsp; / &nbsp; Technical SEO</div>
+<h3>Add twitter:card</h3>
+<div class="stats">1 instance · 1 of 1 page</div>
+<p>Shared links may lack a useful preview.</p>
+<div class="example"><pre>/  twitter:card · no content</pre>
+<p><b>Fix</b> &nbsp; Set the value for this page and verify it in a preview.</p>
+<pre class="fix">&lt;meta name=&quot;twitter:card&quot; content=&quot;summary_large_image&quot;&gt;</pre></div>
+</article>
+<div class="info"><h3>Informational observations</h3><table><thead><tr><th>Check</th><th>Instances</th><th>Pages</th></tr></thead><tbody><tr><td>Review answer structure</td><td>1</td><td>1</td></tr><tr><td>Consider an optional llms.txt</td><td>1</td><td>1</td></tr><tr><td>Review Referrer-Policy</td><td>1</td><td>1</td></tr><tr><td>List the sitemap in robots.txt</td><td>1</td><td>1</td></tr></tbody></table></div>
+</section>
+<section class="roadmap"><h2><small>04</small>Repair roadmap</h2>
+<p>Confirm each shared pattern before changing a template. After each fix, repeat the scan and test keyboard navigation, zoom and screen reader output.</p><div class="day"><h3><small>Day 1</small>Address individual medium priorities</h3><p>Add a main heading × 1 · Identify the main content × 1 · Identify the site in structured data × 1 · Expose the primary text without JavaScript × 1 · Add a meta description × 1</p></div><div class="day"><h3><small>Day 2</small>Check remaining settings and content</h3><p>Provide a route past repeated content × 1 · Review identity links × 1 · Review CSP × 1 · Review the HTTP entry point × 1 · Review HSTS × 1 · Review X-Content-Type-Options × 1 · Review Framing policy × 1 · Declare the preferred URL × 1 · Add og:description × 1 · Add og:image × 1 · Add og:title × 1 · Review crawler guidance × 1 · Check sitemap availability × 1 · Title length outside suggested range × 1 · Add twitter:card × 1</p></div><div class="day"><h3><small>Day 3</small>Review optional improvements</h3><p>Review answer structure × 1 · Consider an optional llms.txt × 1 · Review Referrer-Policy × 1 · List the sitemap in robots.txt × 1</p></div></section>
+<section class="method"><h2><small>05</small>Checks and method</h2>
+<h3>Passed checks</h3><p class="fine">1/1 Document has a valid language tag · 1/1 Page title present · 1/1 Opening summary within length guide · 1/1 axe found no contrast violations in evaluated text</p><p class="fine">Counts show pages with a recorded pass. Site checks are listed separately from page counts.</p>
+<h3>How to read the scores</h3>
+<p>Group by category, rule and severity. Weight each group by the share of eligible pages affected. Browser rules use rendered pages, static contrast uses unrendered pages and site checks count once.</p>
+<table><thead><tr><th>critical</th><th>high</th><th>medium</th><th>low</th><th>info</th></tr></thead><tbody><tr><td>25</td><td>10</td><td>5</td><td>1.5</td><td>0</td></tr></tbody></table>
+<p>Penalty = weight × (0.35 + 0.65 × share) × min(1.5, 1 + 0.25 × log₂(instances per affected page)). Category = round(100 × exp(−total penalty / 60)), capped at 59 for any critical issue. Overall = round(0.35 × accessibility + 0.40 × SEO + 0.25 × AI). Compare similar coverage.</p>
+<h3>Scope and limits</h3>
+<p>We inspect public HTML, response headers, internal links within the page limit and selected crawler files. Images and sitemap locations are sampled. When available, Chrome checks a 390 × 844 mobile viewport with axe-core contrast analysis and a short script wait. External resources and interactions are limited.</p>
+<p>WCAG 2.2 AA references guide manual review. Check language, descriptions, generated markup, controls, keyboard flow and responsive layouts in context. Metadata lengths, schema properties and AI signals are editorial heuristics. Test fixes before release.</p>
+<p class="notice">Automated checks. Not a legal certification or a guarantee of rankings or AI citations.</p></section>
+
+</main></body></html>

@@ -1,0 +1,2581 @@
+{
+  "schemaVersion": 2,
+  "url": "https://fieldguide.example/",
+  "tier": "full",
+  "date": "2026-12-21T03:32:52.134Z",
+  "dateLocal": "Dec 20, 2026, 10:32 PM ET",
+  "pages": [
+    {
+      "url": "https://fieldguide.example/",
+      "notes": [],
+      "links": [
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tracks",
+        "https://fieldguide.example/tides"
+      ],
+      "title": "A field guide to the salt marsh | Salt Marsh Field Guide",
+      "description": "",
+      "passed": [
+        "Document has a valid language tag",
+        "Page title present",
+        "One top-level heading",
+        "Single main landmark",
+        "Single banner landmark",
+        "title within suggested length",
+        "Self-referencing absolute canonical",
+        "X-Content-Type-Options header present",
+        "Referrer-Policy header present",
+        "Framing policy header present",
+        "robots.txt retrieved and parsed"
+      ],
+      "images": [],
+      "observations": {
+        "emptyAlt": 0,
+        "types": [],
+        "typeCount": 0,
+        "questions": 0,
+        "definitions": 0,
+        "faq": false,
+        "summaryLength": 28,
+        "names": [],
+        "before": {
+          "text": 195,
+          "links": 6
+        },
+        "after": {
+          "text": 195,
+          "links": 6
+        },
+        "blockedResources": 0,
+        "resourceBytes": 0,
+        "stylesMissing": 0
+      },
+      "otherHosts": [],
+      "rendered": true,
+      "status": 200,
+      "redirects": [],
+      "renderError": null,
+      "score": 82
+    },
+    {
+      "url": "https://fieldguide.example/birds",
+      "notes": [],
+      "links": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tracks",
+        "https://fieldguide.example/tides"
+      ],
+      "title": "Birds along the tidal creek | Salt Marsh Field Guide",
+      "description": "",
+      "passed": [
+        "Document has a valid language tag",
+        "Page title present",
+        "One top-level heading",
+        "Single main landmark",
+        "Single banner landmark",
+        "title within suggested length",
+        "Self-referencing absolute canonical"
+      ],
+      "images": [],
+      "observations": {
+        "emptyAlt": 0,
+        "types": [],
+        "typeCount": 0,
+        "questions": 0,
+        "definitions": 0,
+        "faq": false,
+        "summaryLength": 28,
+        "names": [],
+        "before": {
+          "text": 188,
+          "links": 7
+        },
+        "after": {
+          "text": 188,
+          "links": 7
+        },
+        "blockedResources": 0,
+        "resourceBytes": 0,
+        "stylesMissing": 0
+      },
+      "otherHosts": [],
+      "rendered": true,
+      "status": 200,
+      "redirects": [],
+      "renderError": null,
+      "score": 81
+    },
+    {
+      "url": "https://fieldguide.example/grasses",
+      "notes": [],
+      "links": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/tracks",
+        "https://fieldguide.example/tides"
+      ],
+      "title": "How marsh grasses move with the water | Salt Marsh Field Guide",
+      "description": "",
+      "passed": [
+        "Document has a valid language tag",
+        "Page title present",
+        "One top-level heading",
+        "Single main landmark",
+        "Single banner landmark",
+        "Self-referencing absolute canonical"
+      ],
+      "images": [],
+      "observations": {
+        "emptyAlt": 0,
+        "types": [],
+        "typeCount": 0,
+        "questions": 1,
+        "definitions": 0,
+        "faq": false,
+        "summaryLength": 28,
+        "names": [],
+        "before": {
+          "text": 184,
+          "links": 6
+        },
+        "after": {
+          "text": 184,
+          "links": 6
+        },
+        "blockedResources": 0,
+        "resourceBytes": 0,
+        "stylesMissing": 0
+      },
+      "otherHosts": [],
+      "rendered": true,
+      "status": 200,
+      "redirects": [],
+      "renderError": null,
+      "score": 84
+    },
+    {
+      "url": "https://fieldguide.example/tracks",
+      "notes": [],
+      "links": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides"
+      ],
+      "title": "Reading tracks at low tide | Salt Marsh Field Guide",
+      "description": "",
+      "passed": [
+        "Document has a valid language tag",
+        "Page title present",
+        "One top-level heading",
+        "Single main landmark",
+        "Single banner landmark",
+        "title within suggested length",
+        "Self-referencing absolute canonical"
+      ],
+      "images": [],
+      "observations": {
+        "emptyAlt": 0,
+        "types": [],
+        "typeCount": 0,
+        "questions": 0,
+        "definitions": 0,
+        "faq": false,
+        "summaryLength": 28,
+        "names": [],
+        "before": {
+          "text": 192,
+          "links": 6
+        },
+        "after": {
+          "text": 192,
+          "links": 6
+        },
+        "blockedResources": 0,
+        "resourceBytes": 0,
+        "stylesMissing": 0
+      },
+      "otherHosts": [],
+      "rendered": true,
+      "status": 200,
+      "redirects": [],
+      "renderError": null,
+      "score": 85
+    },
+    {
+      "url": "https://fieldguide.example/tides",
+      "notes": [],
+      "links": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tracks",
+        "https://fieldguide.example/tide-chart"
+      ],
+      "title": "A day between the tides | Salt Marsh Field Guide",
+      "description": "",
+      "passed": [
+        "Document has a valid language tag",
+        "Page title present",
+        "One top-level heading",
+        "Single main landmark",
+        "Single banner landmark",
+        "title within suggested length",
+        "Self-referencing absolute canonical"
+      ],
+      "images": [],
+      "observations": {
+        "emptyAlt": 0,
+        "types": [],
+        "typeCount": 0,
+        "questions": 0,
+        "definitions": 0,
+        "faq": false,
+        "summaryLength": 28,
+        "names": [],
+        "before": {
+          "text": 202,
+          "links": 7
+        },
+        "after": {
+          "text": 202,
+          "links": 7
+        },
+        "blockedResources": 0,
+        "resourceBytes": 0,
+        "stylesMissing": 0
+      },
+      "otherHosts": [],
+      "rendered": true,
+      "status": 200,
+      "redirects": [],
+      "renderError": null,
+      "score": 83
+    }
+  ],
+  "site": {
+    "robots": {
+      "status": 200,
+      "errors": 0,
+      "sitemaps": []
+    },
+    "bots": {
+      "GPTBot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "ClaudeBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "PerplexityBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed",
+      "Applebot-Extended": "allowed"
+    },
+    "llms": {
+      "status": 404,
+      "structured": false
+    },
+    "maps": [
+      {
+        "url": "https://fieldguide.example/sitemap.xml",
+        "status": 404
+      }
+    ],
+    "httpsRedirect": false,
+    "otherHosts": []
+  },
+  "notes": [],
+  "passed": [
+    "Document has a valid language tag",
+    "Page title present",
+    "One top-level heading",
+    "Single main landmark",
+    "Single banner landmark",
+    "title within suggested length",
+    "Self-referencing absolute canonical",
+    "X-Content-Type-Options header present",
+    "Referrer-Policy header present",
+    "Framing policy header present",
+    "robots.txt retrieved and parsed"
+  ],
+  "findings": [
+    {
+      "id": "contrast",
+      "category": "accessibility",
+      "severity": "high",
+      "title": "Increase text contrast",
+      "why": "Low contrast makes text hard to distinguish.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        ".edition",
+        "<p class=\"edition\">Field notes · Winter edition</p>",
+        "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #999999, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+      ],
+      "fix": {
+        "summary": "Set this element’s text color to #767676. Keep #ffffff and test this foreground for at least 4.5:1 in every state.",
+        "code": ".edition { color: #767676; }",
+        "language": "css"
+      },
+      "wcag": "1.4.3"
+    },
+    {
+      "id": "contrast",
+      "category": "accessibility",
+      "severity": "high",
+      "title": "Increase text contrast",
+      "why": "Low contrast makes text hard to distinguish.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        ".edition",
+        "<p class=\"edition\">Field notes · Winter edition</p>",
+        "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #999999, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+      ],
+      "fix": {
+        "summary": "Set this element’s text color to #767676. Keep #ffffff and test this foreground for at least 4.5:1 in every state.",
+        "code": ".edition { color: #767676; }",
+        "language": "css"
+      },
+      "wcag": "1.4.3"
+    },
+    {
+      "id": "link-name",
+      "category": "accessibility",
+      "severity": "high",
+      "title": "Name this link",
+      "why": "People using assistive technology need to know its purpose.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "<a href=\"/tracks\"><svg width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M3 16h26m-10-9 10 9-10 9\" stroke=\"black\" fill=\"none\"></path></svg></a>"
+      ],
+      "fix": {
+        "summary": "Verify this draft describes the actual purpose.",
+        "code": "<a href=\"/tracks\" aria-label=\"tracks\"><svg width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M3 16h26m-10-9 10 9-10 9\" stroke=\"black\" fill=\"none\"></path></svg></a>",
+        "language": "html"
+      },
+      "wcag": "2.4.4 / 4.1.2"
+    },
+    {
+      "id": "contrast",
+      "category": "accessibility",
+      "severity": "high",
+      "title": "Increase text contrast",
+      "why": "Low contrast makes text hard to distinguish.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        ".edition",
+        "<p class=\"edition\">Field notes · Winter edition</p>",
+        "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #999999, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+      ],
+      "fix": {
+        "summary": "Set this element’s text color to #767676. Keep #ffffff and test this foreground for at least 4.5:1 in every state.",
+        "code": ".edition { color: #767676; }",
+        "language": "css"
+      },
+      "wcag": "1.4.3"
+    },
+    {
+      "id": "contrast",
+      "category": "accessibility",
+      "severity": "high",
+      "title": "Increase text contrast",
+      "why": "Low contrast makes text hard to distinguish.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        ".edition",
+        "<p class=\"edition\">Field notes · Winter edition</p>",
+        "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #999999, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+      ],
+      "fix": {
+        "summary": "Set this element’s text color to #767676. Keep #ffffff and test this foreground for at least 4.5:1 in every state.",
+        "code": ".edition { color: #767676; }",
+        "language": "css"
+      },
+      "wcag": "1.4.3"
+    },
+    {
+      "id": "contrast",
+      "category": "accessibility",
+      "severity": "high",
+      "title": "Increase text contrast",
+      "why": "Low contrast makes text hard to distinguish.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        ".edition",
+        "<p class=\"edition\">Field notes · Winter edition</p>",
+        "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #999999, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+      ],
+      "fix": {
+        "summary": "Set this element’s text color to #767676. Keep #ffffff and test this foreground for at least 4.5:1 in every state.",
+        "code": ".edition { color: #767676; }",
+        "language": "css"
+      },
+      "wcag": "1.4.3"
+    },
+    {
+      "id": "description-length",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Add a meta description",
+      "why": "Result previews may omit context or truncate important words.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "description · 0 characters · "
+      ],
+      "fix": {
+        "summary": "Aim for 70–160 characters. Review the draft against the page.",
+        "code": "<meta name=\"description\" content=\"Explore the birds, grasses and small creatures that leave tracks in the sand.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "entity",
+      "category": "ai",
+      "severity": "medium",
+      "title": "Identify the site in structured data",
+      "why": "A named entity helps machines connect pages to a publisher.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "Entity types · none"
+      ],
+      "fix": {
+        "summary": "Verify the name and insert a WebSite record in the head.",
+        "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Salt Marsh Field Guide\",\"url\":\"https://fieldguide.example/\"}</script>",
+        "language": "html"
+      }
+    },
+    {
+      "id": "placeholder-label",
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Placeholder used as the only label",
+      "why": "People using assistive technology need to know its purpose.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "<input type=\"search\" placeholder=\"Search the guide\">"
+      ],
+      "fix": {
+        "summary": "Add a persistent visible label. Confirm the draft matches its purpose.",
+        "code": "<label>Search the guide <input type=\"search\" placeholder=\"Search the guide\"></label>",
+        "language": "html"
+      },
+      "wcag": "3.3.2"
+    },
+    {
+      "id": "description-length",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Add a meta description",
+      "why": "Result previews may omit context or truncate important words.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "description · 0 characters · "
+      ],
+      "fix": {
+        "summary": "Aim for 70–160 characters. Review the draft against the page.",
+        "code": "<meta name=\"description\" content=\"Watch how slowly it moves its feet before it strikes at a passing fish.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "placeholder-label",
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Placeholder used as the only label",
+      "why": "People using assistive technology need to know its purpose.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "<input type=\"search\" placeholder=\"Search the guide\">"
+      ],
+      "fix": {
+        "summary": "Add a persistent visible label. Confirm the draft matches its purpose.",
+        "code": "<label>Search the guide <input type=\"search\" placeholder=\"Search the guide\"></label>",
+        "language": "html"
+      },
+      "wcag": "3.3.2"
+    },
+    {
+      "id": "description-length",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Add a meta description",
+      "why": "Result previews may omit context or truncate important words.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        "description · 0 characters · "
+      ],
+      "fix": {
+        "summary": "Aim for 70–160 characters. Review the draft against the page.",
+        "code": "<meta name=\"description\" content=\"Its dense stems slow the water and trap fine sediment among the roots.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "placeholder-label",
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Placeholder used as the only label",
+      "why": "People using assistive technology need to know its purpose.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        "<input type=\"search\" placeholder=\"Search the guide\">"
+      ],
+      "fix": {
+        "summary": "Add a persistent visible label. Confirm the draft matches its purpose.",
+        "code": "<label>Search the guide <input type=\"search\" placeholder=\"Search the guide\"></label>",
+        "language": "html"
+      },
+      "wcag": "3.3.2"
+    },
+    {
+      "id": "broken",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Broken internal link",
+      "why": "The destination reports that it is missing.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "https://fieldguide.example/tide-chart",
+        "HTTP 404"
+      ],
+      "fix": {
+        "summary": "Replace the link with a working destination.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "description-length",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Add a meta description",
+      "why": "Result previews may omit context or truncate important words.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "description · 0 characters · "
+      ],
+      "fix": {
+        "summary": "Aim for 70–160 characters. Review the draft against the page.",
+        "code": "<meta name=\"description\" content=\"As the water falls, shallow pools reveal small fish and drifting shells.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "placeholder-label",
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Placeholder used as the only label",
+      "why": "People using assistive technology need to know its purpose.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "<input type=\"search\" placeholder=\"Search the guide\">"
+      ],
+      "fix": {
+        "summary": "Add a persistent visible label. Confirm the draft matches its purpose.",
+        "code": "<label>Search the guide <input type=\"search\" placeholder=\"Search the guide\"></label>",
+        "language": "html"
+      },
+      "wcag": "3.3.2"
+    },
+    {
+      "id": "description-length",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Add a meta description",
+      "why": "Result previews may omit context or truncate important words.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        "description · 0 characters · "
+      ],
+      "fix": {
+        "summary": "Aim for 70–160 characters. Review the draft against the page.",
+        "code": "<meta name=\"description\" content=\"Thin trails in wet sand can lead to a tiny crab burrow.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "placeholder-label",
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Placeholder used as the only label",
+      "why": "People using assistive technology need to know its purpose.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        "<input type=\"search\" placeholder=\"Search the guide\">"
+      ],
+      "fix": {
+        "summary": "Add a persistent visible label. Confirm the draft matches its purpose.",
+        "code": "<label>Search the guide <input type=\"search\" placeholder=\"Search the guide\"></label>",
+        "language": "html"
+      },
+      "wcag": "3.3.2"
+    },
+    {
+      "id": "content-security-policy",
+      "category": "security",
+      "severity": "low",
+      "title": "Review CSP",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "content-security-policy absent on HTTP 200"
+      ],
+      "fix": {
+        "summary": "A policy can limit script sources. Start with a report-only policy.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "https",
+      "category": "security",
+      "severity": "low",
+      "title": "Review the HTTP entry point",
+      "why": "Unencrypted entry points may expose content.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "http://fieldguide.example/ · HTTP 200"
+      ],
+      "fix": {
+        "summary": "Once TLS works, redirect HTTP requests to HTTPS.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:description",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:description",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "og:description · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:description\" content=\"Explore the birds, grasses and small creatures that leave tracks in the sand.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:image",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:image",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "og:image · no content"
+      ],
+      "fix": {
+        "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:title",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:title",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "og:title · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:title\" content=\"A field guide to the salt marsh | Salt Marsh Field Guide\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "same-as",
+      "category": "ai",
+      "severity": "low",
+      "title": "Review identity links",
+      "why": "Verified external profiles may clarify who publishes the site.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "Entity sameAs URLs · 0"
+      ],
+      "fix": {
+        "summary": "Include sameAs only for profiles you control.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "sitemap",
+      "category": "seo",
+      "severity": "low",
+      "title": "Check sitemap availability",
+      "why": "A sitemap can expose pages outside navigation.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "https://fieldguide.example/sitemap.xml · HTTP 404"
+      ],
+      "fix": {
+        "summary": "Serve valid XML here or declare an alternate location.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "strict-transport-security",
+      "category": "security",
+      "severity": "low",
+      "title": "Review HSTS",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "strict-transport-security absent on HTTP 200"
+      ],
+      "fix": {
+        "summary": "Consider HSTS after validating HTTPS coverage.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "summary",
+      "category": "ai",
+      "severity": "low",
+      "title": "Make the opening summary concise",
+      "why": "A short stand-alone explanation is easier to quote.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "28 characters in description or first paragraph"
+      ],
+      "fix": {
+        "summary": "Try a direct summary of 50–320 characters.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "twitter:card",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add twitter:card",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "twitter:card · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:description",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:description",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "og:description · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:description\" content=\"Watch how slowly it moves its feet before it strikes at a passing fish.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:image",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:image",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "og:image · no content"
+      ],
+      "fix": {
+        "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:title",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:title",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "og:title · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:title\" content=\"Birds along the tidal creek | Salt Marsh Field Guide\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "summary",
+      "category": "ai",
+      "severity": "low",
+      "title": "Make the opening summary concise",
+      "why": "A short stand-alone explanation is easier to quote.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "28 characters in description or first paragraph"
+      ],
+      "fix": {
+        "summary": "Try a direct summary of 50–320 characters.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "twitter:card",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add twitter:card",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "twitter:card · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:description",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:description",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        "og:description · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:description\" content=\"Its dense stems slow the water and trap fine sediment among the roots.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:image",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:image",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        "og:image · no content"
+      ],
+      "fix": {
+        "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:title",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:title",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        "og:title · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "summary",
+      "category": "ai",
+      "severity": "low",
+      "title": "Make the opening summary concise",
+      "why": "A short stand-alone explanation is easier to quote.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        "28 characters in description or first paragraph"
+      ],
+      "fix": {
+        "summary": "Try a direct summary of 50–320 characters.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "title-length",
+      "category": "seo",
+      "severity": "low",
+      "title": "Title is long",
+      "why": "Result previews may omit context or truncate important words.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        "title · 62 characters · How marsh grasses move with the water | Salt Marsh Field Guide"
+      ],
+      "fix": {
+        "summary": "Aim for 30–60 characters. Include the page topic and relevant context.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "twitter:card",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add twitter:card",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/grasses",
+      "evidence": [
+        "twitter:card · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:description",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:description",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "og:description · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:description\" content=\"As the water falls, shallow pools reveal small fish and drifting shells.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:image",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:image",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "og:image · no content"
+      ],
+      "fix": {
+        "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:title",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:title",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "og:title · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:title\" content=\"A day between the tides | Salt Marsh Field Guide\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "summary",
+      "category": "ai",
+      "severity": "low",
+      "title": "Make the opening summary concise",
+      "why": "A short stand-alone explanation is easier to quote.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "28 characters in description or first paragraph"
+      ],
+      "fix": {
+        "summary": "Try a direct summary of 50–320 characters.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "twitter:card",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add twitter:card",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "twitter:card · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:description",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:description",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        "og:description · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:description\" content=\"Thin trails in wet sand can lead to a tiny crab burrow.\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "og:image",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:image",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        "og:image · no content"
+      ],
+      "fix": {
+        "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:title",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:title",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        "og:title · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:title\" content=\"Reading tracks at low tide | Salt Marsh Field Guide\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "summary",
+      "category": "ai",
+      "severity": "low",
+      "title": "Make the opening summary concise",
+      "why": "A short stand-alone explanation is easier to quote.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        "28 characters in description or first paragraph"
+      ],
+      "fix": {
+        "summary": "Try a direct summary of 50–320 characters.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "twitter:card",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add twitter:card",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        "twitter:card · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "extract",
+      "category": "ai",
+      "severity": "info",
+      "title": "Review answer structure",
+      "why": "Questions and definitions can make reference material easier to extract.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "FAQPage / QAPage, question headings and definition lists · 0"
+      ],
+      "fix": {
+        "summary": "For genuine questions, use clear headings followed by direct answers.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "llms",
+      "category": "ai",
+      "severity": "info",
+      "title": "Consider an optional llms.txt",
+      "why": "Adoption varies. This file does not ensure citation.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "https://fieldguide.example/llms.txt · HTTP 404"
+      ],
+      "fix": {
+        "summary": "If useful, maintain a short Markdown index.",
+        "code": "# A field guide to the salt marsh | Salt Marsh Field Guide\n\n## Pages\n- [Homepage](https://fieldguide.example/)",
+        "language": "markdown"
+      }
+    },
+    {
+      "id": "robots-map",
+      "category": "seo",
+      "severity": "info",
+      "title": "List the sitemap in robots.txt",
+      "why": "A declaration makes the sitemap easier to locate.",
+      "page": "https://fieldguide.example/",
+      "evidence": [
+        "https://fieldguide.example/robots.txt · no valid Sitemap field"
+      ],
+      "fix": {
+        "summary": "After verifying the sitemap, add its location.",
+        "code": "Sitemap: https://fieldguide.example/sitemap.xml",
+        "language": "text"
+      }
+    },
+    {
+      "id": "extract",
+      "category": "ai",
+      "severity": "info",
+      "title": "Review answer structure",
+      "why": "Questions and definitions can make reference material easier to extract.",
+      "page": "https://fieldguide.example/birds",
+      "evidence": [
+        "FAQPage / QAPage, question headings and definition lists · 0"
+      ],
+      "fix": {
+        "summary": "For genuine questions, use clear headings followed by direct answers.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "extract",
+      "category": "ai",
+      "severity": "info",
+      "title": "Review answer structure",
+      "why": "Questions and definitions can make reference material easier to extract.",
+      "page": "https://fieldguide.example/tides",
+      "evidence": [
+        "FAQPage / QAPage, question headings and definition lists · 0"
+      ],
+      "fix": {
+        "summary": "For genuine questions, use clear headings followed by direct answers.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "extract",
+      "category": "ai",
+      "severity": "info",
+      "title": "Review answer structure",
+      "why": "Questions and definitions can make reference material easier to extract.",
+      "page": "https://fieldguide.example/tracks",
+      "evidence": [
+        "FAQPage / QAPage, question headings and definition lists · 0"
+      ],
+      "fix": {
+        "summary": "For genuine questions, use clear headings followed by direct answers.",
+        "code": "",
+        "language": "text"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "key": "accessibility:contrast:high",
+      "category": "accessibility",
+      "id": "contrast",
+      "severity": "high",
+      "title": "Increase text contrast",
+      "why": "Low contrast makes text hard to distinguish.",
+      "wcag": "1.4.3",
+      "evaluated": 5,
+      "instances": 5,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "13c6ff9659c1cc7880ce3d6f9d18cf7c0c134684",
+          "count": 5,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/grasses",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "contrast",
+            "category": "accessibility",
+            "severity": "high",
+            "title": "Increase text contrast",
+            "why": "Low contrast makes text hard to distinguish.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              ".edition",
+              "<p class=\"edition\">Field notes · Winter edition</p>",
+              "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #999999, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+            ],
+            "fix": {
+              "summary": "Set this element’s text color to #767676. Keep #ffffff and test this foreground for at least 4.5:1 in every state.",
+              "code": ".edition { color: #767676; }",
+              "language": "css"
+            },
+            "wcag": "1.4.3"
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "contrast",
+          "category": "accessibility",
+          "severity": "high",
+          "title": "Increase text contrast",
+          "why": "Low contrast makes text hard to distinguish.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            ".edition",
+            "<p class=\"edition\">Field notes · Winter edition</p>",
+            "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #999999, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+          ],
+          "fix": {
+            "summary": "Set this element’s text color to #767676. Keep #ffffff and test this foreground for at least 4.5:1 in every state.",
+            "code": ".edition { color: #767676; }",
+            "language": "css"
+          },
+          "wcag": "1.4.3"
+        }
+      ],
+      "fix": {
+        "summary": "Set this element’s text color to #767676. Keep #ffffff and test this foreground for at least 4.5:1 in every state.",
+        "snippets": [
+          ".edition { color: #767676; }"
+        ]
+      },
+      "share": 1,
+      "penalty": 10
+    },
+    {
+      "key": "accessibility:placeholder-label:medium",
+      "category": "accessibility",
+      "id": "placeholder-label",
+      "severity": "medium",
+      "title": "Placeholder used as the only label",
+      "why": "People using assistive technology need to know its purpose.",
+      "wcag": "3.3.2",
+      "evaluated": 5,
+      "instances": 5,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "8abb28f6380c6199ece6579ef1aa268ca278b0bc",
+          "count": 5,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/grasses",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "placeholder-label",
+            "category": "accessibility",
+            "severity": "medium",
+            "title": "Placeholder used as the only label",
+            "why": "People using assistive technology need to know its purpose.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "<input type=\"search\" placeholder=\"Search the guide\">"
+            ],
+            "fix": {
+              "summary": "Add a persistent visible label. Confirm the draft matches its purpose.",
+              "code": "<label>Search the guide <input type=\"search\" placeholder=\"Search the guide\"></label>",
+              "language": "html"
+            },
+            "wcag": "3.3.2"
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "placeholder-label",
+          "category": "accessibility",
+          "severity": "medium",
+          "title": "Placeholder used as the only label",
+          "why": "People using assistive technology need to know its purpose.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "<input type=\"search\" placeholder=\"Search the guide\">"
+          ],
+          "fix": {
+            "summary": "Add a persistent visible label. Confirm the draft matches its purpose.",
+            "code": "<label>Search the guide <input type=\"search\" placeholder=\"Search the guide\"></label>",
+            "language": "html"
+          },
+          "wcag": "3.3.2"
+        }
+      ],
+      "fix": {
+        "summary": "Add a persistent visible label. Confirm the draft matches its purpose.",
+        "snippets": [
+          "<label>Search the guide <input type=\"search\" placeholder=\"Search the guide\"></label>"
+        ]
+      },
+      "share": 1,
+      "penalty": 5
+    },
+    {
+      "key": "ai:entity:medium",
+      "category": "ai",
+      "id": "entity",
+      "severity": "medium",
+      "title": "Identify the site in structured data",
+      "why": "A named entity helps machines connect pages to a publisher.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/"
+      ],
+      "templates": [
+        {
+          "signature": "a7e720aea6c5b23b1626a3fcce5a3016d171486a",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/"
+          ],
+          "example": {
+            "id": "entity",
+            "category": "ai",
+            "severity": "medium",
+            "title": "Identify the site in structured data",
+            "why": "A named entity helps machines connect pages to a publisher.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "Entity types · none"
+            ],
+            "fix": {
+              "summary": "Verify the name and insert a WebSite record in the head.",
+              "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Salt Marsh Field Guide\",\"url\":\"https://fieldguide.example/\"}</script>",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "entity",
+          "category": "ai",
+          "severity": "medium",
+          "title": "Identify the site in structured data",
+          "why": "A named entity helps machines connect pages to a publisher.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "Entity types · none"
+          ],
+          "fix": {
+            "summary": "Verify the name and insert a WebSite record in the head.",
+            "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Salt Marsh Field Guide\",\"url\":\"https://fieldguide.example/\"}</script>",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Verify the name and insert a WebSite record in the head.",
+        "snippets": [
+          "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Salt Marsh Field Guide\",\"url\":\"https://fieldguide.example/\"}</script>"
+        ]
+      },
+      "share": 1,
+      "penalty": 5
+    },
+    {
+      "key": "seo:description-length:medium",
+      "category": "seo",
+      "id": "description-length",
+      "severity": "medium",
+      "title": "Add a meta description",
+      "why": "Result previews may omit context or truncate important words.",
+      "evaluated": 5,
+      "instances": 5,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "c694d56616edb284ef9953cd4de2ea1f3875e64e",
+          "count": 5,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/grasses",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "description-length",
+            "category": "seo",
+            "severity": "medium",
+            "title": "Add a meta description",
+            "why": "Result previews may omit context or truncate important words.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "description · 0 characters · "
+            ],
+            "fix": {
+              "summary": "Aim for 70–160 characters. Review the draft against the page.",
+              "code": "<meta name=\"description\" content=\"Explore the birds, grasses and small creatures that leave tracks in the sand.\">",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "description-length",
+          "category": "seo",
+          "severity": "medium",
+          "title": "Add a meta description",
+          "why": "Result previews may omit context or truncate important words.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "description · 0 characters · "
+          ],
+          "fix": {
+            "summary": "Aim for 70–160 characters. Review the draft against the page.",
+            "code": "<meta name=\"description\" content=\"Explore the birds, grasses and small creatures that leave tracks in the sand.\">",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Aim for 70–160 characters. Review the draft against the page.",
+        "snippets": [
+          "<meta name=\"description\" content=\"Explore the birds, grasses and small creatures that leave tracks in the sand.\">"
+        ]
+      },
+      "share": 1,
+      "penalty": 5
+    },
+    {
+      "key": "accessibility:link-name:high",
+      "category": "accessibility",
+      "id": "link-name",
+      "severity": "high",
+      "title": "Name this link",
+      "why": "People using assistive technology need to know its purpose.",
+      "wcag": "2.4.4 / 4.1.2",
+      "evaluated": 5,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/birds"
+      ],
+      "templates": [
+        {
+          "signature": "9d4bfaadfcb924116ea24c6045cdeea6783cd21e",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/birds"
+          ],
+          "example": {
+            "id": "link-name",
+            "category": "accessibility",
+            "severity": "high",
+            "title": "Name this link",
+            "why": "People using assistive technology need to know its purpose.",
+            "page": "https://fieldguide.example/birds",
+            "evidence": [
+              "<a href=\"/tracks\"><svg width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M3 16h26m-10-9 10 9-10 9\" stroke=\"black\" fill=\"none\"></path></svg></a>"
+            ],
+            "fix": {
+              "summary": "Verify this draft describes the actual purpose.",
+              "code": "<a href=\"/tracks\" aria-label=\"tracks\"><svg width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M3 16h26m-10-9 10 9-10 9\" stroke=\"black\" fill=\"none\"></path></svg></a>",
+              "language": "html"
+            },
+            "wcag": "2.4.4 / 4.1.2"
+          }
+        }
+      ],
+      "sitewide": false,
+      "examples": [
+        {
+          "id": "link-name",
+          "category": "accessibility",
+          "severity": "high",
+          "title": "Name this link",
+          "why": "People using assistive technology need to know its purpose.",
+          "page": "https://fieldguide.example/birds",
+          "evidence": [
+            "<a href=\"/tracks\"><svg width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M3 16h26m-10-9 10 9-10 9\" stroke=\"black\" fill=\"none\"></path></svg></a>"
+          ],
+          "fix": {
+            "summary": "Verify this draft describes the actual purpose.",
+            "code": "<a href=\"/tracks\" aria-label=\"tracks\"><svg width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M3 16h26m-10-9 10 9-10 9\" stroke=\"black\" fill=\"none\"></path></svg></a>",
+            "language": "html"
+          },
+          "wcag": "2.4.4 / 4.1.2"
+        }
+      ],
+      "fix": {
+        "summary": "Verify this draft describes the actual purpose.",
+        "snippets": [
+          "<a href=\"/tracks\" aria-label=\"tracks\"><svg width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M3 16h26m-10-9 10 9-10 9\" stroke=\"black\" fill=\"none\"></path></svg></a>"
+        ]
+      },
+      "share": 0.2,
+      "penalty": 4.8
+    },
+    {
+      "key": "seo:broken:medium",
+      "category": "seo",
+      "id": "broken",
+      "severity": "medium",
+      "title": "Broken internal link",
+      "why": "The destination reports that it is missing.",
+      "evaluated": 5,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/tides"
+      ],
+      "templates": [
+        {
+          "signature": "b1ecae499c8c260ac5c6d4ca15f84110940f92fe",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/tides"
+          ],
+          "example": {
+            "id": "broken",
+            "category": "seo",
+            "severity": "medium",
+            "title": "Broken internal link",
+            "why": "The destination reports that it is missing.",
+            "page": "https://fieldguide.example/tides",
+            "evidence": [
+              "https://fieldguide.example/tide-chart",
+              "HTTP 404"
+            ],
+            "fix": {
+              "summary": "Replace the link with a working destination.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": false,
+      "examples": [
+        {
+          "id": "broken",
+          "category": "seo",
+          "severity": "medium",
+          "title": "Broken internal link",
+          "why": "The destination reports that it is missing.",
+          "page": "https://fieldguide.example/tides",
+          "evidence": [
+            "https://fieldguide.example/tide-chart",
+            "HTTP 404"
+          ],
+          "fix": {
+            "summary": "Replace the link with a working destination.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Replace the link with a working destination.",
+        "snippets": []
+      },
+      "share": 0.2,
+      "penalty": 2.4
+    },
+    {
+      "key": "ai:same-as:low",
+      "category": "ai",
+      "id": "same-as",
+      "severity": "low",
+      "title": "Review identity links",
+      "why": "Verified external profiles may clarify who publishes the site.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/"
+      ],
+      "templates": [
+        {
+          "signature": "61ad6771f2ba0b7325a35764c1303c7b28373955",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/"
+          ],
+          "example": {
+            "id": "same-as",
+            "category": "ai",
+            "severity": "low",
+            "title": "Review identity links",
+            "why": "Verified external profiles may clarify who publishes the site.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "Entity sameAs URLs · 0"
+            ],
+            "fix": {
+              "summary": "Include sameAs only for profiles you control.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "same-as",
+          "category": "ai",
+          "severity": "low",
+          "title": "Review identity links",
+          "why": "Verified external profiles may clarify who publishes the site.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "Entity sameAs URLs · 0"
+          ],
+          "fix": {
+            "summary": "Include sameAs only for profiles you control.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Include sameAs only for profiles you control.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "ai:summary:low",
+      "category": "ai",
+      "id": "summary",
+      "severity": "low",
+      "title": "Make the opening summary concise",
+      "why": "A short stand-alone explanation is easier to quote.",
+      "evaluated": 5,
+      "instances": 5,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "bad31dce9b8f74c3673edbdf3e6f1c099ce0e309",
+          "count": 5,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/grasses",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "summary",
+            "category": "ai",
+            "severity": "low",
+            "title": "Make the opening summary concise",
+            "why": "A short stand-alone explanation is easier to quote.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "28 characters in description or first paragraph"
+            ],
+            "fix": {
+              "summary": "Try a direct summary of 50–320 characters.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "summary",
+          "category": "ai",
+          "severity": "low",
+          "title": "Make the opening summary concise",
+          "why": "A short stand-alone explanation is easier to quote.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "28 characters in description or first paragraph"
+          ],
+          "fix": {
+            "summary": "Try a direct summary of 50–320 characters.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Try a direct summary of 50–320 characters.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "security:content-security-policy:low",
+      "category": "security",
+      "id": "content-security-policy",
+      "severity": "low",
+      "title": "Review CSP",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/"
+      ],
+      "templates": [
+        {
+          "signature": "7fc0c1cadef47b41c464eae84273d447c316dba3",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/"
+          ],
+          "example": {
+            "id": "content-security-policy",
+            "category": "security",
+            "severity": "low",
+            "title": "Review CSP",
+            "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "content-security-policy absent on HTTP 200"
+            ],
+            "fix": {
+              "summary": "A policy can limit script sources. Start with a report-only policy.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "content-security-policy",
+          "category": "security",
+          "severity": "low",
+          "title": "Review CSP",
+          "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "content-security-policy absent on HTTP 200"
+          ],
+          "fix": {
+            "summary": "A policy can limit script sources. Start with a report-only policy.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "A policy can limit script sources. Start with a report-only policy.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "security:https:low",
+      "category": "security",
+      "id": "https",
+      "severity": "low",
+      "title": "Review the HTTP entry point",
+      "why": "Unencrypted entry points may expose content.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/"
+      ],
+      "templates": [
+        {
+          "signature": "f15585b0a30f4a614142910f3a9afbdc70bc1efb",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/"
+          ],
+          "example": {
+            "id": "https",
+            "category": "security",
+            "severity": "low",
+            "title": "Review the HTTP entry point",
+            "why": "Unencrypted entry points may expose content.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "http://fieldguide.example/ · HTTP 200"
+            ],
+            "fix": {
+              "summary": "Once TLS works, redirect HTTP requests to HTTPS.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "https",
+          "category": "security",
+          "severity": "low",
+          "title": "Review the HTTP entry point",
+          "why": "Unencrypted entry points may expose content.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "http://fieldguide.example/ · HTTP 200"
+          ],
+          "fix": {
+            "summary": "Once TLS works, redirect HTTP requests to HTTPS.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Once TLS works, redirect HTTP requests to HTTPS.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "security:strict-transport-security:low",
+      "category": "security",
+      "id": "strict-transport-security",
+      "severity": "low",
+      "title": "Review HSTS",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/"
+      ],
+      "templates": [
+        {
+          "signature": "0223485b2375ca151ef146317a264385597c8c26",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/"
+          ],
+          "example": {
+            "id": "strict-transport-security",
+            "category": "security",
+            "severity": "low",
+            "title": "Review HSTS",
+            "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "strict-transport-security absent on HTTP 200"
+            ],
+            "fix": {
+              "summary": "Consider HSTS after validating HTTPS coverage.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "strict-transport-security",
+          "category": "security",
+          "severity": "low",
+          "title": "Review HSTS",
+          "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "strict-transport-security absent on HTTP 200"
+          ],
+          "fix": {
+            "summary": "Consider HSTS after validating HTTPS coverage.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Consider HSTS after validating HTTPS coverage.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:og:description:low",
+      "category": "seo",
+      "id": "og:description",
+      "severity": "low",
+      "title": "Add og:description",
+      "why": "Shared links may lack a useful preview.",
+      "evaluated": 5,
+      "instances": 5,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "c184648370692702cdb70e23ce566606b1bbb1d1",
+          "count": 5,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/grasses",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "og:description",
+            "category": "seo",
+            "severity": "low",
+            "title": "Add og:description",
+            "why": "Shared links may lack a useful preview.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "og:description · no content"
+            ],
+            "fix": {
+              "summary": "Set the value for this page and verify it in a preview.",
+              "code": "<meta property=\"og:description\" content=\"Explore the birds, grasses and small creatures that leave tracks in the sand.\">",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "og:description",
+          "category": "seo",
+          "severity": "low",
+          "title": "Add og:description",
+          "why": "Shared links may lack a useful preview.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "og:description · no content"
+          ],
+          "fix": {
+            "summary": "Set the value for this page and verify it in a preview.",
+            "code": "<meta property=\"og:description\" content=\"Explore the birds, grasses and small creatures that leave tracks in the sand.\">",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "snippets": [
+          "<meta property=\"og:description\" content=\"Explore the birds, grasses and small creatures that leave tracks in the sand.\">"
+        ]
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:og:image:low",
+      "category": "seo",
+      "id": "og:image",
+      "severity": "low",
+      "title": "Add og:image",
+      "why": "Shared links may lack a useful preview.",
+      "evaluated": 5,
+      "instances": 5,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "0dd9fd6fcc89455889bac38ede6fd48c837e6ed5",
+          "count": 5,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/grasses",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "og:image",
+            "category": "seo",
+            "severity": "low",
+            "title": "Add og:image",
+            "why": "Shared links may lack a useful preview.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "og:image · no content"
+            ],
+            "fix": {
+              "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "og:image",
+          "category": "seo",
+          "severity": "low",
+          "title": "Add og:image",
+          "why": "Shared links may lack a useful preview.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "og:image · no content"
+          ],
+          "fix": {
+            "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:og:title:low",
+      "category": "seo",
+      "id": "og:title",
+      "severity": "low",
+      "title": "Add og:title",
+      "why": "Shared links may lack a useful preview.",
+      "evaluated": 5,
+      "instances": 5,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "3b39583de19d42e4059bd4426a8e91f9539378c2",
+          "count": 5,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/grasses",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "og:title",
+            "category": "seo",
+            "severity": "low",
+            "title": "Add og:title",
+            "why": "Shared links may lack a useful preview.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "og:title · no content"
+            ],
+            "fix": {
+              "summary": "Set the value for this page and verify it in a preview.",
+              "code": "<meta property=\"og:title\" content=\"A field guide to the salt marsh | Salt Marsh Field Guide\">",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "og:title",
+          "category": "seo",
+          "severity": "low",
+          "title": "Add og:title",
+          "why": "Shared links may lack a useful preview.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "og:title · no content"
+          ],
+          "fix": {
+            "summary": "Set the value for this page and verify it in a preview.",
+            "code": "<meta property=\"og:title\" content=\"A field guide to the salt marsh | Salt Marsh Field Guide\">",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "snippets": [
+          "<meta property=\"og:title\" content=\"A field guide to the salt marsh | Salt Marsh Field Guide\">"
+        ]
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:sitemap:low",
+      "category": "seo",
+      "id": "sitemap",
+      "severity": "low",
+      "title": "Check sitemap availability",
+      "why": "A sitemap can expose pages outside navigation.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/"
+      ],
+      "templates": [
+        {
+          "signature": "0e86dd7db6056d8dd37eb5fa6cea5c762999331a",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/"
+          ],
+          "example": {
+            "id": "sitemap",
+            "category": "seo",
+            "severity": "low",
+            "title": "Check sitemap availability",
+            "why": "A sitemap can expose pages outside navigation.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "https://fieldguide.example/sitemap.xml · HTTP 404"
+            ],
+            "fix": {
+              "summary": "Serve valid XML here or declare an alternate location.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "sitemap",
+          "category": "seo",
+          "severity": "low",
+          "title": "Check sitemap availability",
+          "why": "A sitemap can expose pages outside navigation.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "https://fieldguide.example/sitemap.xml · HTTP 404"
+          ],
+          "fix": {
+            "summary": "Serve valid XML here or declare an alternate location.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Serve valid XML here or declare an alternate location.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:twitter:card:low",
+      "category": "seo",
+      "id": "twitter:card",
+      "severity": "low",
+      "title": "Add twitter:card",
+      "why": "Shared links may lack a useful preview.",
+      "evaluated": 5,
+      "instances": 5,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/grasses",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "fb6acf06769abb37fcc2582cfc3a745ae194f0af",
+          "count": 5,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/grasses",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "twitter:card",
+            "category": "seo",
+            "severity": "low",
+            "title": "Add twitter:card",
+            "why": "Shared links may lack a useful preview.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "twitter:card · no content"
+            ],
+            "fix": {
+              "summary": "Set the value for this page and verify it in a preview.",
+              "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "twitter:card",
+          "category": "seo",
+          "severity": "low",
+          "title": "Add twitter:card",
+          "why": "Shared links may lack a useful preview.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "twitter:card · no content"
+          ],
+          "fix": {
+            "summary": "Set the value for this page and verify it in a preview.",
+            "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "snippets": [
+          "<meta name=\"twitter:card\" content=\"summary_large_image\">"
+        ]
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:title-length:low",
+      "category": "seo",
+      "id": "title-length",
+      "severity": "low",
+      "title": "Title length outside suggested range",
+      "why": "Result previews may omit context or truncate important words.",
+      "evaluated": 5,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/grasses"
+      ],
+      "templates": [
+        {
+          "signature": "ed82737646307b019e2c0aa003ae335d5ad24958",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/grasses"
+          ],
+          "example": {
+            "id": "title-length",
+            "category": "seo",
+            "severity": "low",
+            "title": "Title is long",
+            "why": "Result previews may omit context or truncate important words.",
+            "page": "https://fieldguide.example/grasses",
+            "evidence": [
+              "title · 62 characters · How marsh grasses move with the water | Salt Marsh Field Guide"
+            ],
+            "fix": {
+              "summary": "Aim for 30–60 characters. Include the page topic and relevant context.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": false,
+      "examples": [
+        {
+          "id": "title-length",
+          "category": "seo",
+          "severity": "low",
+          "title": "Title is long",
+          "why": "Result previews may omit context or truncate important words.",
+          "page": "https://fieldguide.example/grasses",
+          "evidence": [
+            "title · 62 characters · How marsh grasses move with the water | Salt Marsh Field Guide"
+          ],
+          "fix": {
+            "summary": "Aim for 30–60 characters. Include the page topic and relevant context.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Aim for 30–60 characters. Include the page topic and relevant context.",
+        "snippets": []
+      },
+      "share": 0.2,
+      "penalty": 0.72
+    },
+    {
+      "key": "ai:extract:info",
+      "category": "ai",
+      "id": "extract",
+      "severity": "info",
+      "title": "Review answer structure",
+      "why": "Questions and definitions can make reference material easier to extract.",
+      "evaluated": 5,
+      "instances": 4,
+      "pages": [
+        "https://fieldguide.example/",
+        "https://fieldguide.example/birds",
+        "https://fieldguide.example/tides",
+        "https://fieldguide.example/tracks"
+      ],
+      "templates": [
+        {
+          "signature": "8f6b9340ec4557ed8aac596e4767a2117225f084",
+          "count": 4,
+          "pages": [
+            "https://fieldguide.example/",
+            "https://fieldguide.example/birds",
+            "https://fieldguide.example/tides",
+            "https://fieldguide.example/tracks"
+          ],
+          "example": {
+            "id": "extract",
+            "category": "ai",
+            "severity": "info",
+            "title": "Review answer structure",
+            "why": "Questions and definitions can make reference material easier to extract.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "FAQPage / QAPage, question headings and definition lists · 0"
+            ],
+            "fix": {
+              "summary": "For genuine questions, use clear headings followed by direct answers.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "extract",
+          "category": "ai",
+          "severity": "info",
+          "title": "Review answer structure",
+          "why": "Questions and definitions can make reference material easier to extract.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "FAQPage / QAPage, question headings and definition lists · 0"
+          ],
+          "fix": {
+            "summary": "For genuine questions, use clear headings followed by direct answers.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "For genuine questions, use clear headings followed by direct answers.",
+        "snippets": []
+      },
+      "share": 0.8,
+      "penalty": 0
+    },
+    {
+      "key": "ai:llms:info",
+      "category": "ai",
+      "id": "llms",
+      "severity": "info",
+      "title": "Consider an optional llms.txt",
+      "why": "Adoption varies. This file does not ensure citation.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/"
+      ],
+      "templates": [
+        {
+          "signature": "c4fcc83d41cdbb58b214a2d6d0352940c93db1bd",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/"
+          ],
+          "example": {
+            "id": "llms",
+            "category": "ai",
+            "severity": "info",
+            "title": "Consider an optional llms.txt",
+            "why": "Adoption varies. This file does not ensure citation.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "https://fieldguide.example/llms.txt · HTTP 404"
+            ],
+            "fix": {
+              "summary": "If useful, maintain a short Markdown index.",
+              "code": "# A field guide to the salt marsh | Salt Marsh Field Guide\n\n## Pages\n- [Homepage](https://fieldguide.example/)",
+              "language": "markdown"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "llms",
+          "category": "ai",
+          "severity": "info",
+          "title": "Consider an optional llms.txt",
+          "why": "Adoption varies. This file does not ensure citation.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "https://fieldguide.example/llms.txt · HTTP 404"
+          ],
+          "fix": {
+            "summary": "If useful, maintain a short Markdown index.",
+            "code": "# A field guide to the salt marsh | Salt Marsh Field Guide\n\n## Pages\n- [Homepage](https://fieldguide.example/)",
+            "language": "markdown"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "If useful, maintain a short Markdown index.",
+        "snippets": [
+          "# A field guide to the salt marsh | Salt Marsh Field Guide\n\n## Pages\n- [Homepage](https://fieldguide.example/)"
+        ]
+      },
+      "share": 1,
+      "penalty": 0
+    },
+    {
+      "key": "seo:robots-map:info",
+      "category": "seo",
+      "id": "robots-map",
+      "severity": "info",
+      "title": "List the sitemap in robots.txt",
+      "why": "A declaration makes the sitemap easier to locate.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://fieldguide.example/"
+      ],
+      "templates": [
+        {
+          "signature": "b37181f6f0d5702f1cc6c0e409c7e5fd1d064a22",
+          "count": 1,
+          "pages": [
+            "https://fieldguide.example/"
+          ],
+          "example": {
+            "id": "robots-map",
+            "category": "seo",
+            "severity": "info",
+            "title": "List the sitemap in robots.txt",
+            "why": "A declaration makes the sitemap easier to locate.",
+            "page": "https://fieldguide.example/",
+            "evidence": [
+              "https://fieldguide.example/robots.txt · no valid Sitemap field"
+            ],
+            "fix": {
+              "summary": "After verifying the sitemap, add its location.",
+              "code": "Sitemap: https://fieldguide.example/sitemap.xml",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "robots-map",
+          "category": "seo",
+          "severity": "info",
+          "title": "List the sitemap in robots.txt",
+          "why": "A declaration makes the sitemap easier to locate.",
+          "page": "https://fieldguide.example/",
+          "evidence": [
+            "https://fieldguide.example/robots.txt · no valid Sitemap field"
+          ],
+          "fix": {
+            "summary": "After verifying the sitemap, add its location.",
+            "code": "Sitemap: https://fieldguide.example/sitemap.xml",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "After verifying the sitemap, add its location.",
+        "snippets": [
+          "Sitemap: https://fieldguide.example/sitemap.xml"
+        ]
+      },
+      "share": 1,
+      "penalty": 0
+    }
+  ],
+  "scores": {
+    "accessibility": 72,
+    "seo": 77,
+    "ai": 88,
+    "performance": 100,
+    "security": 93,
+    "overall": 78
+  }
+}

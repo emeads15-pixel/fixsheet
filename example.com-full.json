@@ -1,0 +1,2031 @@
+{
+  "schemaVersion": 2,
+  "url": "https://example.com/",
+  "tier": "full",
+  "date": "2026-12-21T03:32:51.780Z",
+  "dateLocal": "Dec 20, 2026, 10:32 PM ET",
+  "pages": [
+    {
+      "url": "https://example.com/",
+      "notes": [],
+      "links": [],
+      "title": "Example Domain",
+      "description": "",
+      "passed": [
+        "Document has a valid language tag",
+        "Page title present",
+        "Opening summary within length guide",
+        "axe found no contrast violations in evaluated text"
+      ],
+      "images": [],
+      "observations": {
+        "emptyAlt": 0,
+        "types": [],
+        "typeCount": 0,
+        "questions": 0,
+        "definitions": 0,
+        "faq": false,
+        "summaryLength": 156,
+        "names": [],
+        "before": {
+          "text": 132,
+          "links": 0
+        },
+        "after": {
+          "text": 779,
+          "links": 1
+        },
+        "blockedResources": 0,
+        "resourceBytes": 1963,
+        "stylesMissing": 0
+      },
+      "otherHosts": [],
+      "rendered": true,
+      "status": 200,
+      "redirects": [],
+      "renderError": null,
+      "score": 80
+    }
+  ],
+  "site": {
+    "robots": {
+      "status": 404,
+      "errors": 0,
+      "sitemaps": []
+    },
+    "bots": {
+      "GPTBot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "ClaudeBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "PerplexityBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed",
+      "Applebot-Extended": "allowed"
+    },
+    "llms": {
+      "status": 404,
+      "structured": false
+    },
+    "maps": [
+      {
+        "url": "https://example.com/sitemap.xml",
+        "status": 404
+      }
+    ],
+    "httpsRedirect": false,
+    "otherHosts": []
+  },
+  "notes": [],
+  "passed": [
+    "Document has a valid language tag",
+    "Page title present",
+    "Opening summary within length guide",
+    "axe found no contrast violations in evaluated text"
+  ],
+  "findings": [
+    {
+      "id": "description-length",
+      "category": "seo",
+      "severity": "medium",
+      "title": "Add a meta description",
+      "why": "Result previews may omit context or truncate important words.",
+      "page": "https://example.com/",
+      "evidence": [
+        "description · 0 characters · "
+      ],
+      "fix": {
+        "summary": "Aim for 70–160 characters. Include the page topic and relevant context.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "entity",
+      "category": "ai",
+      "severity": "medium",
+      "title": "Identify the site in structured data",
+      "why": "A named entity helps machines connect pages to a publisher.",
+      "page": "https://example.com/",
+      "evidence": [
+        "Entity types · none"
+      ],
+      "fix": {
+        "summary": "Verify the name and insert a WebSite record in the head.",
+        "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"example.com\",\"url\":\"https://example.com/\"}</script>",
+        "language": "html"
+      }
+    },
+    {
+      "id": "h1",
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Add a main heading",
+      "why": "A visible heading helps visitors confirm the topic.",
+      "page": "https://example.com/",
+      "evidence": [
+        "h1 · 0 matches"
+      ],
+      "fix": {
+        "summary": "Place the page topic above the first paragraph.",
+        "code": "<h1>example.com</h1>",
+        "language": "html"
+      },
+      "wcag": "1.3.1"
+    },
+    {
+      "id": "js",
+      "category": "ai",
+      "severity": "medium",
+      "title": "Expose the primary text without JavaScript",
+      "why": "Crawlers without scripting may miss more than half the text.",
+      "page": "https://example.com/",
+      "evidence": [
+        "Raw · 132 characters, 0 links",
+        "Rendered · 779 characters, 1 links",
+        "Rendered excerpt · Learn more"
+      ],
+      "fix": {
+        "summary": "Send core content and links in the initial HTML.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "main",
+      "category": "accessibility",
+      "severity": "medium",
+      "title": "Identify the main content",
+      "why": "Landmark navigation can take readers straight to the page content.",
+      "page": "https://example.com/",
+      "evidence": [
+        "main or role=main · 0 matches"
+      ],
+      "fix": {
+        "summary": "Wrap the primary content once, outside repeated navigation.",
+        "code": "<main id=\"main\">\n  <!-- Move primary content here -->\n</main>",
+        "language": "html"
+      },
+      "wcag": "1.3.1"
+    },
+    {
+      "id": "canonical-count",
+      "category": "seo",
+      "severity": "low",
+      "title": "Declare the preferred URL",
+      "why": "A single preference helps consolidate duplicate URLs.",
+      "page": "https://example.com/",
+      "evidence": [
+        "link[rel=canonical] · 0"
+      ],
+      "fix": {
+        "summary": "Use this address if it is the preferred version.",
+        "code": "<link rel=\"canonical\" href=\"https://example.com/\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "content-security-policy",
+      "category": "security",
+      "severity": "low",
+      "title": "Review CSP",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "page": "https://example.com/",
+      "evidence": [
+        "content-security-policy absent on HTTP 200"
+      ],
+      "fix": {
+        "summary": "A policy can limit script sources. Start with a report-only policy.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "https",
+      "category": "security",
+      "severity": "low",
+      "title": "Review the HTTP entry point",
+      "why": "Unencrypted entry points may expose content.",
+      "page": "https://example.com/",
+      "evidence": [
+        "http://example.com/ · HTTP 200"
+      ],
+      "fix": {
+        "summary": "Once TLS works, redirect HTTP requests to HTTPS.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:description",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:description",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://example.com/",
+      "evidence": [
+        "og:description · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:image",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:image",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://example.com/",
+      "evidence": [
+        "og:image · no content"
+      ],
+      "fix": {
+        "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "og:title",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add og:title",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://example.com/",
+      "evidence": [
+        "og:title · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta property=\"og:title\" content=\"Example Domain\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "robots",
+      "category": "seo",
+      "severity": "low",
+      "title": "Review crawler guidance",
+      "why": "Without a robots file crawlers may assume default access.",
+      "page": "https://example.com/",
+      "evidence": [
+        "https://example.com/robots.txt · HTTP 404"
+      ],
+      "fix": {
+        "summary": "Publish intentional crawl rules and a sitemap location.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "same-as",
+      "category": "ai",
+      "severity": "low",
+      "title": "Review identity links",
+      "why": "Verified external profiles may clarify who publishes the site.",
+      "page": "https://example.com/",
+      "evidence": [
+        "Entity sameAs URLs · 0"
+      ],
+      "fix": {
+        "summary": "Include sameAs only for profiles you control.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "sitemap",
+      "category": "seo",
+      "severity": "low",
+      "title": "Check sitemap availability",
+      "why": "A sitemap can expose pages outside navigation.",
+      "page": "https://example.com/",
+      "evidence": [
+        "https://example.com/sitemap.xml · HTTP 404"
+      ],
+      "fix": {
+        "summary": "Serve valid XML here or declare an alternate location.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "skip",
+      "category": "accessibility",
+      "severity": "low",
+      "title": "Provide a route past repeated content",
+      "why": "Keyboard users benefit when long navigation repeats.",
+      "page": "https://example.com/",
+      "evidence": [
+        "<a href=\"https://iana.org/help/example-domains\">Learn more</a>"
+      ],
+      "fix": {
+        "summary": "If navigation repeats, add a first link and matching main target.",
+        "code": "<a href=\"#main\">Skip to content</a>",
+        "language": "html"
+      },
+      "wcag": "2.4.1"
+    },
+    {
+      "id": "strict-transport-security",
+      "category": "security",
+      "severity": "low",
+      "title": "Review HSTS",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "page": "https://example.com/",
+      "evidence": [
+        "strict-transport-security absent on HTTP 200"
+      ],
+      "fix": {
+        "summary": "Consider HSTS after validating HTTPS coverage.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "title-length",
+      "category": "seo",
+      "severity": "low",
+      "title": "Title is short",
+      "why": "Result previews may omit context or truncate important words.",
+      "page": "https://example.com/",
+      "evidence": [
+        "title · 14 characters · Example Domain"
+      ],
+      "fix": {
+        "summary": "Aim for 30–60 characters. Include the page topic and relevant context.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "twitter:card",
+      "category": "seo",
+      "severity": "low",
+      "title": "Add twitter:card",
+      "why": "Shared links may lack a useful preview.",
+      "page": "https://example.com/",
+      "evidence": [
+        "twitter:card · no content"
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+        "language": "html"
+      }
+    },
+    {
+      "id": "x-content-type-options",
+      "category": "security",
+      "severity": "low",
+      "title": "Review X-Content-Type-Options",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "page": "https://example.com/",
+      "evidence": [
+        "x-content-type-options absent on HTTP 200"
+      ],
+      "fix": {
+        "summary": "Consider nosniff with correct MIME types.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "x-frame-options",
+      "category": "security",
+      "severity": "low",
+      "title": "Review Framing policy",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "page": "https://example.com/",
+      "evidence": [
+        "x-frame-options absent on HTTP 200"
+      ],
+      "fix": {
+        "summary": "Consider CSP frame-ancestors unless embedding is intended.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "extract",
+      "category": "ai",
+      "severity": "info",
+      "title": "Review answer structure",
+      "why": "Questions and definitions can make reference material easier to extract.",
+      "page": "https://example.com/",
+      "evidence": [
+        "FAQPage / QAPage, question headings and definition lists · 0"
+      ],
+      "fix": {
+        "summary": "For genuine questions, use clear headings followed by direct answers.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "llms",
+      "category": "ai",
+      "severity": "info",
+      "title": "Consider an optional llms.txt",
+      "why": "Adoption varies. This file does not ensure citation.",
+      "page": "https://example.com/",
+      "evidence": [
+        "https://example.com/llms.txt · HTTP 404"
+      ],
+      "fix": {
+        "summary": "If useful, maintain a short Markdown index.",
+        "code": "# Example Domain\n\n## Pages\n- [Homepage](https://example.com/)",
+        "language": "markdown"
+      }
+    },
+    {
+      "id": "referrer-policy",
+      "category": "security",
+      "severity": "info",
+      "title": "Review Referrer-Policy",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "page": "https://example.com/",
+      "evidence": [
+        "referrer-policy absent on HTTP 200"
+      ],
+      "fix": {
+        "summary": "Set an explicit policy if browser defaults do not fit.",
+        "code": "",
+        "language": "text"
+      }
+    },
+    {
+      "id": "robots-map",
+      "category": "seo",
+      "severity": "info",
+      "title": "List the sitemap in robots.txt",
+      "why": "A declaration makes the sitemap easier to locate.",
+      "page": "https://example.com/",
+      "evidence": [
+        "https://example.com/robots.txt · no valid Sitemap field"
+      ],
+      "fix": {
+        "summary": "After verifying the sitemap, add its location.",
+        "code": "Sitemap: https://example.com/sitemap.xml",
+        "language": "text"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "key": "accessibility:h1:medium",
+      "category": "accessibility",
+      "id": "h1",
+      "severity": "medium",
+      "title": "Add a main heading",
+      "why": "A visible heading helps visitors confirm the topic.",
+      "wcag": "1.3.1",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "5ceed81cfa77e3954137c6a053ab5c9847ec383a",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "h1",
+            "category": "accessibility",
+            "severity": "medium",
+            "title": "Add a main heading",
+            "why": "A visible heading helps visitors confirm the topic.",
+            "page": "https://example.com/",
+            "evidence": [
+              "h1 · 0 matches"
+            ],
+            "fix": {
+              "summary": "Place the page topic above the first paragraph.",
+              "code": "<h1>example.com</h1>",
+              "language": "html"
+            },
+            "wcag": "1.3.1"
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "h1",
+          "category": "accessibility",
+          "severity": "medium",
+          "title": "Add a main heading",
+          "why": "A visible heading helps visitors confirm the topic.",
+          "page": "https://example.com/",
+          "evidence": [
+            "h1 · 0 matches"
+          ],
+          "fix": {
+            "summary": "Place the page topic above the first paragraph.",
+            "code": "<h1>example.com</h1>",
+            "language": "html"
+          },
+          "wcag": "1.3.1"
+        }
+      ],
+      "fix": {
+        "summary": "Place the page topic above the first paragraph.",
+        "snippets": [
+          "<h1>example.com</h1>"
+        ]
+      },
+      "share": 1,
+      "penalty": 5
+    },
+    {
+      "key": "accessibility:main:medium",
+      "category": "accessibility",
+      "id": "main",
+      "severity": "medium",
+      "title": "Identify the main content",
+      "why": "Landmark navigation can take readers straight to the page content.",
+      "wcag": "1.3.1",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "219fe1df6c256da4f593f8d3793ee1aa6641d3f0",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "main",
+            "category": "accessibility",
+            "severity": "medium",
+            "title": "Identify the main content",
+            "why": "Landmark navigation can take readers straight to the page content.",
+            "page": "https://example.com/",
+            "evidence": [
+              "main or role=main · 0 matches"
+            ],
+            "fix": {
+              "summary": "Wrap the primary content once, outside repeated navigation.",
+              "code": "<main id=\"main\">\n  <!-- Move primary content here -->\n</main>",
+              "language": "html"
+            },
+            "wcag": "1.3.1"
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "main",
+          "category": "accessibility",
+          "severity": "medium",
+          "title": "Identify the main content",
+          "why": "Landmark navigation can take readers straight to the page content.",
+          "page": "https://example.com/",
+          "evidence": [
+            "main or role=main · 0 matches"
+          ],
+          "fix": {
+            "summary": "Wrap the primary content once, outside repeated navigation.",
+            "code": "<main id=\"main\">\n  <!-- Move primary content here -->\n</main>",
+            "language": "html"
+          },
+          "wcag": "1.3.1"
+        }
+      ],
+      "fix": {
+        "summary": "Wrap the primary content once, outside repeated navigation.",
+        "snippets": [
+          "<main id=\"main\">\n  <!-- Move primary content here -->\n</main>"
+        ]
+      },
+      "share": 1,
+      "penalty": 5
+    },
+    {
+      "key": "ai:entity:medium",
+      "category": "ai",
+      "id": "entity",
+      "severity": "medium",
+      "title": "Identify the site in structured data",
+      "why": "A named entity helps machines connect pages to a publisher.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "a7e720aea6c5b23b1626a3fcce5a3016d171486a",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "entity",
+            "category": "ai",
+            "severity": "medium",
+            "title": "Identify the site in structured data",
+            "why": "A named entity helps machines connect pages to a publisher.",
+            "page": "https://example.com/",
+            "evidence": [
+              "Entity types · none"
+            ],
+            "fix": {
+              "summary": "Verify the name and insert a WebSite record in the head.",
+              "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"example.com\",\"url\":\"https://example.com/\"}</script>",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "entity",
+          "category": "ai",
+          "severity": "medium",
+          "title": "Identify the site in structured data",
+          "why": "A named entity helps machines connect pages to a publisher.",
+          "page": "https://example.com/",
+          "evidence": [
+            "Entity types · none"
+          ],
+          "fix": {
+            "summary": "Verify the name and insert a WebSite record in the head.",
+            "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"example.com\",\"url\":\"https://example.com/\"}</script>",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Verify the name and insert a WebSite record in the head.",
+        "snippets": [
+          "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"example.com\",\"url\":\"https://example.com/\"}</script>"
+        ]
+      },
+      "share": 1,
+      "penalty": 5
+    },
+    {
+      "key": "ai:js:medium",
+      "category": "ai",
+      "id": "js",
+      "severity": "medium",
+      "title": "Expose the primary text without JavaScript",
+      "why": "Crawlers without scripting may miss more than half the text.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "dcb20256efd9d70e1e9106fed90636aa03e5c537",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "js",
+            "category": "ai",
+            "severity": "medium",
+            "title": "Expose the primary text without JavaScript",
+            "why": "Crawlers without scripting may miss more than half the text.",
+            "page": "https://example.com/",
+            "evidence": [
+              "Raw · 132 characters, 0 links",
+              "Rendered · 779 characters, 1 links",
+              "Rendered excerpt · Learn more"
+            ],
+            "fix": {
+              "summary": "Send core content and links in the initial HTML.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "js",
+          "category": "ai",
+          "severity": "medium",
+          "title": "Expose the primary text without JavaScript",
+          "why": "Crawlers without scripting may miss more than half the text.",
+          "page": "https://example.com/",
+          "evidence": [
+            "Raw · 132 characters, 0 links",
+            "Rendered · 779 characters, 1 links",
+            "Rendered excerpt · Learn more"
+          ],
+          "fix": {
+            "summary": "Send core content and links in the initial HTML.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Send core content and links in the initial HTML.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 5
+    },
+    {
+      "key": "seo:description-length:medium",
+      "category": "seo",
+      "id": "description-length",
+      "severity": "medium",
+      "title": "Add a meta description",
+      "why": "Result previews may omit context or truncate important words.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "c694d56616edb284ef9953cd4de2ea1f3875e64e",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "description-length",
+            "category": "seo",
+            "severity": "medium",
+            "title": "Add a meta description",
+            "why": "Result previews may omit context or truncate important words.",
+            "page": "https://example.com/",
+            "evidence": [
+              "description · 0 characters · "
+            ],
+            "fix": {
+              "summary": "Aim for 70–160 characters. Include the page topic and relevant context.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "description-length",
+          "category": "seo",
+          "severity": "medium",
+          "title": "Add a meta description",
+          "why": "Result previews may omit context or truncate important words.",
+          "page": "https://example.com/",
+          "evidence": [
+            "description · 0 characters · "
+          ],
+          "fix": {
+            "summary": "Aim for 70–160 characters. Include the page topic and relevant context.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Aim for 70–160 characters. Include the page topic and relevant context.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 5
+    },
+    {
+      "key": "accessibility:skip:low",
+      "category": "accessibility",
+      "id": "skip",
+      "severity": "low",
+      "title": "Provide a route past repeated content",
+      "why": "Keyboard users benefit when long navigation repeats.",
+      "wcag": "2.4.1",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "4e045ceea18cff2d585cc680961a15277a0c295d",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "skip",
+            "category": "accessibility",
+            "severity": "low",
+            "title": "Provide a route past repeated content",
+            "why": "Keyboard users benefit when long navigation repeats.",
+            "page": "https://example.com/",
+            "evidence": [
+              "<a href=\"https://iana.org/help/example-domains\">Learn more</a>"
+            ],
+            "fix": {
+              "summary": "If navigation repeats, add a first link and matching main target.",
+              "code": "<a href=\"#main\">Skip to content</a>",
+              "language": "html"
+            },
+            "wcag": "2.4.1"
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "skip",
+          "category": "accessibility",
+          "severity": "low",
+          "title": "Provide a route past repeated content",
+          "why": "Keyboard users benefit when long navigation repeats.",
+          "page": "https://example.com/",
+          "evidence": [
+            "<a href=\"https://iana.org/help/example-domains\">Learn more</a>"
+          ],
+          "fix": {
+            "summary": "If navigation repeats, add a first link and matching main target.",
+            "code": "<a href=\"#main\">Skip to content</a>",
+            "language": "html"
+          },
+          "wcag": "2.4.1"
+        }
+      ],
+      "fix": {
+        "summary": "If navigation repeats, add a first link and matching main target.",
+        "snippets": [
+          "<a href=\"#main\">Skip to content</a>"
+        ]
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "ai:same-as:low",
+      "category": "ai",
+      "id": "same-as",
+      "severity": "low",
+      "title": "Review identity links",
+      "why": "Verified external profiles may clarify who publishes the site.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "61ad6771f2ba0b7325a35764c1303c7b28373955",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "same-as",
+            "category": "ai",
+            "severity": "low",
+            "title": "Review identity links",
+            "why": "Verified external profiles may clarify who publishes the site.",
+            "page": "https://example.com/",
+            "evidence": [
+              "Entity sameAs URLs · 0"
+            ],
+            "fix": {
+              "summary": "Include sameAs only for profiles you control.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "same-as",
+          "category": "ai",
+          "severity": "low",
+          "title": "Review identity links",
+          "why": "Verified external profiles may clarify who publishes the site.",
+          "page": "https://example.com/",
+          "evidence": [
+            "Entity sameAs URLs · 0"
+          ],
+          "fix": {
+            "summary": "Include sameAs only for profiles you control.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Include sameAs only for profiles you control.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "security:content-security-policy:low",
+      "category": "security",
+      "id": "content-security-policy",
+      "severity": "low",
+      "title": "Review CSP",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "7fc0c1cadef47b41c464eae84273d447c316dba3",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "content-security-policy",
+            "category": "security",
+            "severity": "low",
+            "title": "Review CSP",
+            "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+            "page": "https://example.com/",
+            "evidence": [
+              "content-security-policy absent on HTTP 200"
+            ],
+            "fix": {
+              "summary": "A policy can limit script sources. Start with a report-only policy.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "content-security-policy",
+          "category": "security",
+          "severity": "low",
+          "title": "Review CSP",
+          "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+          "page": "https://example.com/",
+          "evidence": [
+            "content-security-policy absent on HTTP 200"
+          ],
+          "fix": {
+            "summary": "A policy can limit script sources. Start with a report-only policy.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "A policy can limit script sources. Start with a report-only policy.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "security:https:low",
+      "category": "security",
+      "id": "https",
+      "severity": "low",
+      "title": "Review the HTTP entry point",
+      "why": "Unencrypted entry points may expose content.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "54cf2528a92a04241da55e74cd430d5e810755dc",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "https",
+            "category": "security",
+            "severity": "low",
+            "title": "Review the HTTP entry point",
+            "why": "Unencrypted entry points may expose content.",
+            "page": "https://example.com/",
+            "evidence": [
+              "http://example.com/ · HTTP 200"
+            ],
+            "fix": {
+              "summary": "Once TLS works, redirect HTTP requests to HTTPS.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "https",
+          "category": "security",
+          "severity": "low",
+          "title": "Review the HTTP entry point",
+          "why": "Unencrypted entry points may expose content.",
+          "page": "https://example.com/",
+          "evidence": [
+            "http://example.com/ · HTTP 200"
+          ],
+          "fix": {
+            "summary": "Once TLS works, redirect HTTP requests to HTTPS.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Once TLS works, redirect HTTP requests to HTTPS.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "security:strict-transport-security:low",
+      "category": "security",
+      "id": "strict-transport-security",
+      "severity": "low",
+      "title": "Review HSTS",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "0223485b2375ca151ef146317a264385597c8c26",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "strict-transport-security",
+            "category": "security",
+            "severity": "low",
+            "title": "Review HSTS",
+            "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+            "page": "https://example.com/",
+            "evidence": [
+              "strict-transport-security absent on HTTP 200"
+            ],
+            "fix": {
+              "summary": "Consider HSTS after validating HTTPS coverage.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "strict-transport-security",
+          "category": "security",
+          "severity": "low",
+          "title": "Review HSTS",
+          "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+          "page": "https://example.com/",
+          "evidence": [
+            "strict-transport-security absent on HTTP 200"
+          ],
+          "fix": {
+            "summary": "Consider HSTS after validating HTTPS coverage.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Consider HSTS after validating HTTPS coverage.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "security:x-content-type-options:low",
+      "category": "security",
+      "id": "x-content-type-options",
+      "severity": "low",
+      "title": "Review X-Content-Type-Options",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "af00f9a91abfe0bc2659b051507263844b174bd0",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "x-content-type-options",
+            "category": "security",
+            "severity": "low",
+            "title": "Review X-Content-Type-Options",
+            "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+            "page": "https://example.com/",
+            "evidence": [
+              "x-content-type-options absent on HTTP 200"
+            ],
+            "fix": {
+              "summary": "Consider nosniff with correct MIME types.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "x-content-type-options",
+          "category": "security",
+          "severity": "low",
+          "title": "Review X-Content-Type-Options",
+          "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+          "page": "https://example.com/",
+          "evidence": [
+            "x-content-type-options absent on HTTP 200"
+          ],
+          "fix": {
+            "summary": "Consider nosniff with correct MIME types.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Consider nosniff with correct MIME types.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "security:x-frame-options:low",
+      "category": "security",
+      "id": "x-frame-options",
+      "severity": "low",
+      "title": "Review Framing policy",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "d12a2e6bc23a627264bed8cda9e2564931980cfc",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "x-frame-options",
+            "category": "security",
+            "severity": "low",
+            "title": "Review Framing policy",
+            "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+            "page": "https://example.com/",
+            "evidence": [
+              "x-frame-options absent on HTTP 200"
+            ],
+            "fix": {
+              "summary": "Consider CSP frame-ancestors unless embedding is intended.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "x-frame-options",
+          "category": "security",
+          "severity": "low",
+          "title": "Review Framing policy",
+          "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+          "page": "https://example.com/",
+          "evidence": [
+            "x-frame-options absent on HTTP 200"
+          ],
+          "fix": {
+            "summary": "Consider CSP frame-ancestors unless embedding is intended.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Consider CSP frame-ancestors unless embedding is intended.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:canonical-count:low",
+      "category": "seo",
+      "id": "canonical-count",
+      "severity": "low",
+      "title": "Declare the preferred URL",
+      "why": "A single preference helps consolidate duplicate URLs.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "c19f31af19ed4fb5512071bca075adaecdcf7e2b",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "canonical-count",
+            "category": "seo",
+            "severity": "low",
+            "title": "Declare the preferred URL",
+            "why": "A single preference helps consolidate duplicate URLs.",
+            "page": "https://example.com/",
+            "evidence": [
+              "link[rel=canonical] · 0"
+            ],
+            "fix": {
+              "summary": "Use this address if it is the preferred version.",
+              "code": "<link rel=\"canonical\" href=\"https://example.com/\">",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "canonical-count",
+          "category": "seo",
+          "severity": "low",
+          "title": "Declare the preferred URL",
+          "why": "A single preference helps consolidate duplicate URLs.",
+          "page": "https://example.com/",
+          "evidence": [
+            "link[rel=canonical] · 0"
+          ],
+          "fix": {
+            "summary": "Use this address if it is the preferred version.",
+            "code": "<link rel=\"canonical\" href=\"https://example.com/\">",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Use this address if it is the preferred version.",
+        "snippets": [
+          "<link rel=\"canonical\" href=\"https://example.com/\">"
+        ]
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:og:description:low",
+      "category": "seo",
+      "id": "og:description",
+      "severity": "low",
+      "title": "Add og:description",
+      "why": "Shared links may lack a useful preview.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "c184648370692702cdb70e23ce566606b1bbb1d1",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "og:description",
+            "category": "seo",
+            "severity": "low",
+            "title": "Add og:description",
+            "why": "Shared links may lack a useful preview.",
+            "page": "https://example.com/",
+            "evidence": [
+              "og:description · no content"
+            ],
+            "fix": {
+              "summary": "Set the value for this page and verify it in a preview.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "og:description",
+          "category": "seo",
+          "severity": "low",
+          "title": "Add og:description",
+          "why": "Shared links may lack a useful preview.",
+          "page": "https://example.com/",
+          "evidence": [
+            "og:description · no content"
+          ],
+          "fix": {
+            "summary": "Set the value for this page and verify it in a preview.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:og:image:low",
+      "category": "seo",
+      "id": "og:image",
+      "severity": "low",
+      "title": "Add og:image",
+      "why": "Shared links may lack a useful preview.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "0dd9fd6fcc89455889bac38ede6fd48c837e6ed5",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "og:image",
+            "category": "seo",
+            "severity": "low",
+            "title": "Add og:image",
+            "why": "Shared links may lack a useful preview.",
+            "page": "https://example.com/",
+            "evidence": [
+              "og:image · no content"
+            ],
+            "fix": {
+              "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "og:image",
+          "category": "seo",
+          "severity": "low",
+          "title": "Add og:image",
+          "why": "Shared links may lack a useful preview.",
+          "page": "https://example.com/",
+          "evidence": [
+            "og:image · no content"
+          ],
+          "fix": {
+            "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Choose a public raster image at least 200 × 200 pixels. Verify the preview.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:og:title:low",
+      "category": "seo",
+      "id": "og:title",
+      "severity": "low",
+      "title": "Add og:title",
+      "why": "Shared links may lack a useful preview.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "3b39583de19d42e4059bd4426a8e91f9539378c2",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "og:title",
+            "category": "seo",
+            "severity": "low",
+            "title": "Add og:title",
+            "why": "Shared links may lack a useful preview.",
+            "page": "https://example.com/",
+            "evidence": [
+              "og:title · no content"
+            ],
+            "fix": {
+              "summary": "Set the value for this page and verify it in a preview.",
+              "code": "<meta property=\"og:title\" content=\"Example Domain\">",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "og:title",
+          "category": "seo",
+          "severity": "low",
+          "title": "Add og:title",
+          "why": "Shared links may lack a useful preview.",
+          "page": "https://example.com/",
+          "evidence": [
+            "og:title · no content"
+          ],
+          "fix": {
+            "summary": "Set the value for this page and verify it in a preview.",
+            "code": "<meta property=\"og:title\" content=\"Example Domain\">",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "snippets": [
+          "<meta property=\"og:title\" content=\"Example Domain\">"
+        ]
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:robots:low",
+      "category": "seo",
+      "id": "robots",
+      "severity": "low",
+      "title": "Review crawler guidance",
+      "why": "Without a robots file crawlers may assume default access.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "a84013b130e376d30ad0f6acbf1273fcd0526311",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "robots",
+            "category": "seo",
+            "severity": "low",
+            "title": "Review crawler guidance",
+            "why": "Without a robots file crawlers may assume default access.",
+            "page": "https://example.com/",
+            "evidence": [
+              "https://example.com/robots.txt · HTTP 404"
+            ],
+            "fix": {
+              "summary": "Publish intentional crawl rules and a sitemap location.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "robots",
+          "category": "seo",
+          "severity": "low",
+          "title": "Review crawler guidance",
+          "why": "Without a robots file crawlers may assume default access.",
+          "page": "https://example.com/",
+          "evidence": [
+            "https://example.com/robots.txt · HTTP 404"
+          ],
+          "fix": {
+            "summary": "Publish intentional crawl rules and a sitemap location.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Publish intentional crawl rules and a sitemap location.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:sitemap:low",
+      "category": "seo",
+      "id": "sitemap",
+      "severity": "low",
+      "title": "Check sitemap availability",
+      "why": "A sitemap can expose pages outside navigation.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "03a9a5bb2458d956b730712f7ada5d285284df56",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "sitemap",
+            "category": "seo",
+            "severity": "low",
+            "title": "Check sitemap availability",
+            "why": "A sitemap can expose pages outside navigation.",
+            "page": "https://example.com/",
+            "evidence": [
+              "https://example.com/sitemap.xml · HTTP 404"
+            ],
+            "fix": {
+              "summary": "Serve valid XML here or declare an alternate location.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "sitemap",
+          "category": "seo",
+          "severity": "low",
+          "title": "Check sitemap availability",
+          "why": "A sitemap can expose pages outside navigation.",
+          "page": "https://example.com/",
+          "evidence": [
+            "https://example.com/sitemap.xml · HTTP 404"
+          ],
+          "fix": {
+            "summary": "Serve valid XML here or declare an alternate location.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Serve valid XML here or declare an alternate location.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:title-length:low",
+      "category": "seo",
+      "id": "title-length",
+      "severity": "low",
+      "title": "Title length outside suggested range",
+      "why": "Result previews may omit context or truncate important words.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "73abb5ba8bce711bd6f2378fa99b03197edf3653",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "title-length",
+            "category": "seo",
+            "severity": "low",
+            "title": "Title is short",
+            "why": "Result previews may omit context or truncate important words.",
+            "page": "https://example.com/",
+            "evidence": [
+              "title · 14 characters · Example Domain"
+            ],
+            "fix": {
+              "summary": "Aim for 30–60 characters. Include the page topic and relevant context.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "title-length",
+          "category": "seo",
+          "severity": "low",
+          "title": "Title is short",
+          "why": "Result previews may omit context or truncate important words.",
+          "page": "https://example.com/",
+          "evidence": [
+            "title · 14 characters · Example Domain"
+          ],
+          "fix": {
+            "summary": "Aim for 30–60 characters. Include the page topic and relevant context.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Aim for 30–60 characters. Include the page topic and relevant context.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "seo:twitter:card:low",
+      "category": "seo",
+      "id": "twitter:card",
+      "severity": "low",
+      "title": "Add twitter:card",
+      "why": "Shared links may lack a useful preview.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "fb6acf06769abb37fcc2582cfc3a745ae194f0af",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "twitter:card",
+            "category": "seo",
+            "severity": "low",
+            "title": "Add twitter:card",
+            "why": "Shared links may lack a useful preview.",
+            "page": "https://example.com/",
+            "evidence": [
+              "twitter:card · no content"
+            ],
+            "fix": {
+              "summary": "Set the value for this page and verify it in a preview.",
+              "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+              "language": "html"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "twitter:card",
+          "category": "seo",
+          "severity": "low",
+          "title": "Add twitter:card",
+          "why": "Shared links may lack a useful preview.",
+          "page": "https://example.com/",
+          "evidence": [
+            "twitter:card · no content"
+          ],
+          "fix": {
+            "summary": "Set the value for this page and verify it in a preview.",
+            "code": "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+            "language": "html"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Set the value for this page and verify it in a preview.",
+        "snippets": [
+          "<meta name=\"twitter:card\" content=\"summary_large_image\">"
+        ]
+      },
+      "share": 1,
+      "penalty": 1.5
+    },
+    {
+      "key": "ai:extract:info",
+      "category": "ai",
+      "id": "extract",
+      "severity": "info",
+      "title": "Review answer structure",
+      "why": "Questions and definitions can make reference material easier to extract.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "8f6b9340ec4557ed8aac596e4767a2117225f084",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "extract",
+            "category": "ai",
+            "severity": "info",
+            "title": "Review answer structure",
+            "why": "Questions and definitions can make reference material easier to extract.",
+            "page": "https://example.com/",
+            "evidence": [
+              "FAQPage / QAPage, question headings and definition lists · 0"
+            ],
+            "fix": {
+              "summary": "For genuine questions, use clear headings followed by direct answers.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "extract",
+          "category": "ai",
+          "severity": "info",
+          "title": "Review answer structure",
+          "why": "Questions and definitions can make reference material easier to extract.",
+          "page": "https://example.com/",
+          "evidence": [
+            "FAQPage / QAPage, question headings and definition lists · 0"
+          ],
+          "fix": {
+            "summary": "For genuine questions, use clear headings followed by direct answers.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "For genuine questions, use clear headings followed by direct answers.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 0
+    },
+    {
+      "key": "ai:llms:info",
+      "category": "ai",
+      "id": "llms",
+      "severity": "info",
+      "title": "Consider an optional llms.txt",
+      "why": "Adoption varies. This file does not ensure citation.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "2cc0854f41da295890a0648df28da21f5ad2492d",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "llms",
+            "category": "ai",
+            "severity": "info",
+            "title": "Consider an optional llms.txt",
+            "why": "Adoption varies. This file does not ensure citation.",
+            "page": "https://example.com/",
+            "evidence": [
+              "https://example.com/llms.txt · HTTP 404"
+            ],
+            "fix": {
+              "summary": "If useful, maintain a short Markdown index.",
+              "code": "# Example Domain\n\n## Pages\n- [Homepage](https://example.com/)",
+              "language": "markdown"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "llms",
+          "category": "ai",
+          "severity": "info",
+          "title": "Consider an optional llms.txt",
+          "why": "Adoption varies. This file does not ensure citation.",
+          "page": "https://example.com/",
+          "evidence": [
+            "https://example.com/llms.txt · HTTP 404"
+          ],
+          "fix": {
+            "summary": "If useful, maintain a short Markdown index.",
+            "code": "# Example Domain\n\n## Pages\n- [Homepage](https://example.com/)",
+            "language": "markdown"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "If useful, maintain a short Markdown index.",
+        "snippets": [
+          "# Example Domain\n\n## Pages\n- [Homepage](https://example.com/)"
+        ]
+      },
+      "share": 1,
+      "penalty": 0
+    },
+    {
+      "key": "security:referrer-policy:info",
+      "category": "security",
+      "id": "referrer-policy",
+      "severity": "info",
+      "title": "Review Referrer-Policy",
+      "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "7755a1994964312fc4704fe53eb088e45f5c7923",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "referrer-policy",
+            "category": "security",
+            "severity": "info",
+            "title": "Review Referrer-Policy",
+            "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+            "page": "https://example.com/",
+            "evidence": [
+              "referrer-policy absent on HTTP 200"
+            ],
+            "fix": {
+              "summary": "Set an explicit policy if browser defaults do not fit.",
+              "code": "",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "referrer-policy",
+          "category": "security",
+          "severity": "info",
+          "title": "Review Referrer-Policy",
+          "why": "A missing response header is a hardening opportunity, not proof of exposure.",
+          "page": "https://example.com/",
+          "evidence": [
+            "referrer-policy absent on HTTP 200"
+          ],
+          "fix": {
+            "summary": "Set an explicit policy if browser defaults do not fit.",
+            "code": "",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "Set an explicit policy if browser defaults do not fit.",
+        "snippets": []
+      },
+      "share": 1,
+      "penalty": 0
+    },
+    {
+      "key": "seo:robots-map:info",
+      "category": "seo",
+      "id": "robots-map",
+      "severity": "info",
+      "title": "List the sitemap in robots.txt",
+      "why": "A declaration makes the sitemap easier to locate.",
+      "evaluated": 1,
+      "instances": 1,
+      "pages": [
+        "https://example.com/"
+      ],
+      "templates": [
+        {
+          "signature": "767a55a176b6e5392cebf1187aec217199ba899e",
+          "count": 1,
+          "pages": [
+            "https://example.com/"
+          ],
+          "example": {
+            "id": "robots-map",
+            "category": "seo",
+            "severity": "info",
+            "title": "List the sitemap in robots.txt",
+            "why": "A declaration makes the sitemap easier to locate.",
+            "page": "https://example.com/",
+            "evidence": [
+              "https://example.com/robots.txt · no valid Sitemap field"
+            ],
+            "fix": {
+              "summary": "After verifying the sitemap, add its location.",
+              "code": "Sitemap: https://example.com/sitemap.xml",
+              "language": "text"
+            }
+          }
+        }
+      ],
+      "sitewide": true,
+      "examples": [
+        {
+          "id": "robots-map",
+          "category": "seo",
+          "severity": "info",
+          "title": "List the sitemap in robots.txt",
+          "why": "A declaration makes the sitemap easier to locate.",
+          "page": "https://example.com/",
+          "evidence": [
+            "https://example.com/robots.txt · no valid Sitemap field"
+          ],
+          "fix": {
+            "summary": "After verifying the sitemap, add its location.",
+            "code": "Sitemap: https://example.com/sitemap.xml",
+            "language": "text"
+          }
+        }
+      ],
+      "fix": {
+        "summary": "After verifying the sitemap, add its location.",
+        "snippets": [
+          "Sitemap: https://example.com/sitemap.xml"
+        ]
+      },
+      "share": 1,
+      "penalty": 0
+    }
+  ],
+  "scores": {
+    "accessibility": 83,
+    "seo": 75,
+    "ai": 83,
+    "performance": 100,
+    "security": 88,
+    "overall": 80
+  }
+}
