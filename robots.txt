@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+
+Sitemap: https://emeads15-pixel.github.io/fixsheet/sitemap.xml

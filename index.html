@@ -17,18 +17,92 @@
       property="og:description"
       content="Explore a sample audit of a fictional field guide, from page evidence to corrected markup."
     />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://emeads15-pixel.github.io/fixsheet/" />
     <meta property="og:image" content="https://emeads15-pixel.github.io/fixsheet/share.png" />
     <meta property="og:url" content="https://emeads15-pixel.github.io/fixsheet/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fixsheet | Website audits with the fixes written out" />
+    <meta
+      name="twitter:description"
+      content="Explore a sample audit of a fictional field guide, from page evidence to corrected markup."
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <link rel="icon" href="./mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./style.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Fixsheet"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://emeads15-pixel.github.io/fixsheet/#organization",
+            "name": "Fixsheet",
+            "legalName": "ECM Holdings Group LLC",
+            "url": "https://emeads15-pixel.github.io/fixsheet/",
+            "logo": "https://emeads15-pixel.github.io/fixsheet/mark.svg",
+            "email": "ecmholdings8@gmail.com"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://emeads15-pixel.github.io/fixsheet/#website",
+            "name": "Fixsheet",
+            "url": "https://emeads15-pixel.github.io/fixsheet/",
+            "publisher": {
+              "@id": "https://emeads15-pixel.github.io/fixsheet/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://emeads15-pixel.github.io/fixsheet/#service",
+            "name": "Fixsheet website audit",
+            "serviceType": "Website audit with written fixes",
+            "provider": {
+              "@id": "https://emeads15-pixel.github.io/fixsheet/#organization"
+            },
+            "description": "A one-time audit of up to 25 public pages covering accessibility, technical SEO and AI-search readiness, delivered as a PDF with evidence, suggested code and a prioritized plan.",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Fixsheet Express Report",
+                "price": "19.00",
+                "priceCurrency": "USD",
+                "url": "https://buy.stripe.com/7sY5kD1YvfLBfPje0Ibo400",
+                "availability": "https://schema.org/InStock"
+              },
+              {
+                "@type": "Offer",
+                "name": "Fixsheet Full Report",
+                "price": "79.00",
+                "priceCurrency": "USD",
+                "url": "https://buy.stripe.com/3cI4gz1Yv7f5fPj09Sbo401",
+                "availability": "https://schema.org/InStock"
+              },
+              {
+                "@type": "Offer",
+                "name": "Fixsheet Agency 5-Pack",
+                "price": "249.00",
+                "priceCurrency": "USD",
+                "url": "https://buy.stripe.com/7sY5kDfPl6b1fPj09Sbo402",
+                "availability": "https://schema.org/InStock"
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://emeads15-pixel.github.io/fixsheet/",
+            "url": "https://emeads15-pixel.github.io/fixsheet/",
+            "name": "Fixsheet | Website audits with practical fixes",
+            "isPartOf": {
+              "@id": "https://emeads15-pixel.github.io/fixsheet/#website"
+            },
+            "about": {
+              "@id": "https://emeads15-pixel.github.io/fixsheet/#service"
+            }
+          }
+        ]
       }
     </script>
     <script defer src="./config.js"></script>
@@ -41,8 +115,8 @@
         ><img src="./mark.svg" alt="" width="35" height="35" />Fixsheet</a
       >
       <nav aria-label="Main">
-        <a href="#report">Sample report</a><a href="#pricing">Pricing</a
-        ><a href="#faq">FAQ</a>
+        <a href="./sample-report.html">Sample report</a><a href="#pricing">Pricing</a
+        ><a href="#guides">Guides</a>
       </nav>
     </header>
     <main id="main">
@@ -84,7 +158,8 @@
               <h2 tabindex="-1" id="results">What the audit found</h2>
             </div>
             <div class="downloads">
-              <a href="./fieldguide-full.html">Read HTML</a
+              <a href="./sample-report.html">Open the example report</a
+              ><a href="./fieldguide-full.html">Read HTML</a
               ><a class="btn" href="./fieldguide-full.pdf">Open PDF</a>
             </div>
           </div>
@@ -181,6 +256,32 @@
             </ul>
             <div data-tier="agency">Checkout opens soon</div>
           </article>
+        </div>
+      </section>
+      <section class="wrap" id="guides">
+        <p class="mono">Guides / by type of site</p>
+        <h2>Audits for your kind of site</h2>
+        <p>
+          See what a Fixsheet report looks for on a store, a SaaS landing page
+          or a small-business site, with before-and-after examples from the
+          <a href="./sample-report.html">example report</a>.
+        </p>
+        <div class="guide-grid">
+          <a class="card" href="./shopify-store-conversion-audit.html"
+            ><h3>Shopify store conversion audit</h3>
+            <p>Find the accessibility, mobile and search issues on product and collection pages that get in the way of shoppers.</p>
+            <span class="more">Read the guide</span></a
+          >
+          <a class="card" href="./saas-landing-page-teardown.html"
+            ><h3>SaaS landing page teardown</h3>
+            <p>Check your landing page the way browsers, search engines and AI answer tools read it, with the markup to fix each issue.</p>
+            <span class="more">Read the guide</span></a
+          >
+          <a class="card" href="./small-business-website-audit.html"
+            ><h3>Small-business website audit</h3>
+            <p>A plain-language fix sheet of UX, accessibility and SEO problems, with evidence and a plan for the week.</p>
+            <span class="more">Read the guide</span></a
+          >
         </div>
       </section>
       <section class="band" id="developers">
@@ -280,8 +381,11 @@
         >Fixsheet is operated by ECM Holdings Group LLC, St. Petersburg,
         Florida.</small
       >
-      <nav aria-label="Policies">
-        <a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a
+      <nav class="foot-links" aria-label="Site links">
+        <a href="./sample-report.html">Sample report</a><a href="./shopify-store-conversion-audit.html">Shopify audit</a
+        ><a href="./saas-landing-page-teardown.html">SaaS teardown</a
+        ><a href="./small-business-website-audit.html">Small-business audit</a
+        ><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a
         ><a href="./refunds.html">Refunds</a>
       </nav>
     </footer>
