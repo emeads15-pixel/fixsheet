@@ -891,9 +891,9 @@ footer nav.foot-links {
   }
 }
 
-/* Dec 29: four homepage guides sit in an even two-by-two grid */
+/* Dec 29: any grid of exactly four guide cards sits two by two */
 @media (min-width: 621px) {
-  #guides .guide-grid {
+  .guide-grid:has(> .card:nth-child(4):last-child) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
