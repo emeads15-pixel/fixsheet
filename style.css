@@ -722,6 +722,8 @@ dd {
   margin: 12px 0 6px;
 }
 .ba > div {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
 }
 .ba .lbl {
@@ -732,7 +734,7 @@ dd {
 }
 .ba pre {
   margin: 0;
-  height: calc(100% - 26px);
+  flex: 1;
 }
 .ba .before pre {
   background: #fbe9e4;
@@ -886,5 +888,12 @@ footer nav.foot-links {
   .downloads {
     flex-wrap: wrap;
     justify-content: flex-start;
+  }
+}
+
+/* Dec 29: four homepage guides sit in an even two-by-two grid */
+@media (min-width: 621px) {
+  #guides .guide-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

@@ -1,0 +1,18 @@
+.checker { max-width: 900px; padding-top: 48px; padding-bottom: 48px; }
+.checker h1 { font-size: clamp(40px, 6vw, 66px); max-width: 18ch; }
+.checker .intro { font-size: 21px; margin: 24px 0 40px; }
+.checker section { margin: 44px 0; }
+.checker h2 { font-size: clamp(30px, 4vw, 42px); margin-bottom: 20px; }
+.checker .bookmark { background: var(--pale); padding: clamp(20px, 4vw, 36px); margin-top: 32px; }
+.checker textarea, .checker input[type=file] { display: block; width: 100%; margin: 8px 0 20px; }
+.checker textarea { font: 14px/1.5 var(--mono); padding: 14px; border: 1px solid var(--green); border-radius: 3px; resize: vertical; background: white; color: var(--ink); }
+.checker .actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.checker button.btn:not(.primary), .checker a#bookmarklet { background: white; color: var(--green); }
+.checker .btn { display: inline-block; cursor: pointer; text-decoration: none; }
+.checker .primary { background: var(--green); color: white; }
+.checker .check-finding { display: block; background: none; border: 0; border-top: 1px solid var(--line); padding: 24px 0; overflow-wrap: anywhere; }
+.checker h3 { font-size: 27px; margin: 10px 0 16px; }
+.checker pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--pale); padding: 14px; font-size: 14px; }
+.checker .check-label { display: block; letter-spacing: 0; line-height: 1.5; font-size: 15px; margin-top: 16px; }
+.checker .offer { background: var(--mint); padding: clamp(20px, 4vw, 36px); margin-top: 36px; }
+.checker [hidden] { display: none !important; }
