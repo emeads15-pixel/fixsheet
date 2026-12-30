@@ -897,3 +897,13 @@ footer nav.foot-links {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Dec 30: with five or seven guide cards, the last card fills the rest of its row */
+@media (min-width: 621px) {
+  .guide-grid > .card:nth-child(5):last-child {
+    grid-column: span 2;
+  }
+  .guide-grid > .card:nth-child(7):last-child {
+    grid-column: 1 / -1;
+  }
+}
