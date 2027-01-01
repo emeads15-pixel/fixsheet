@@ -914,3 +914,10 @@ footer nav.foot-links {
     grid-column: span 2;
   }
 }
+
+/* Jan 1: with nine guide cards in two columns, the last card fills its row */
+@media (min-width: 621px) and (max-width: 960px) {
+  .guide-grid > .card:nth-child(9):last-child {
+    grid-column: 1 / -1;
+  }
+}
